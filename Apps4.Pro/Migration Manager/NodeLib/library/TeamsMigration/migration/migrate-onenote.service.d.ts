@@ -1,0 +1,47 @@
+import { KeyedCollection } from '../../utils/KeyedCollection';
+import { AppState } from '../../appstate';
+import { DBManager } from '../../db-manager';
+import { SQLDBManager } from '../../database-manager';
+import { GraphApi } from '../../graph-api';
+import { TMSettings } from '../../tm.settings';
+export declare class MigrateOneNote {
+    private migrationGraphApi;
+    private appState;
+    sourceTeam: any;
+    sourceChannel: any;
+    targetTeam: any;
+    targetChannel: any;
+    sourceOnenote: any;
+    trgtOnenotes: any[];
+    actionMsg: string;
+    statuscode: any;
+    sourceSiteId: any;
+    targetSiteId: any;
+    sourceSiteInfo: any;
+    targetSiteInfo: any;
+    SourceTokenName: string;
+    TargetTokenName: string;
+    SourceGraphToken: string;
+    TargetGraphToken: string;
+    channelFilesFolder: KeyedCollection<any[]>;
+    tmSettings: TMSettings;
+    SQLDbmanager: SQLDBManager;
+    dbManager: DBManager;
+    constructor(migrationGraphApi: GraphApi, appState: AppState);
+    migrateOneNoteFile(ts: any, channel: any, newChannel: any, migrationResult: any, msg: any, ChnlFiles?: any): Promise<void>;
+    getSiteInfoAndTeamOneNotes(ts: any, channel: any, newChannel: any): Promise<import("../..").ActionResults>;
+    getSiteId(team: any, channel: any, token: any, siteName: any, TaskId: any, type?: any): Promise<{}>;
+    MigrateOneNote(data: any, action?: any): Promise<void>;
+    CopyOneNoteFile(srcNote: any, ts: any, msg?: any): Promise<void>;
+    createOneNote(ts: any, noteDetail: any, copynote: any, newNote?: any, msg?: any): Promise<{
+        notebook: string;
+        section: any[];
+        pageContent: any[];
+        isoldNote: boolean;
+    }>;
+    moveOnenoteLocation(note: any, response?: any): Promise<void>;
+    getOneNoteFolderPath(ts: any, data: any, msg: any): Promise<void>;
+    migrateTeamOneNoteTab(ts: any, migrationResult: any, actionMsg: any): Promise<void>;
+    migrateChannelOneNoteTab(ts: any, channel: any, newChannel: any, migrationResult: any, result: any, noteTab: any, msg: any): Promise<void>;
+    private UpdateStatus;
+}

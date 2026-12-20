@@ -1,0 +1,34 @@
+import { AppState } from '../../appstate';
+import { RequestApi } from "../../request-api";
+import { SQLDBManager } from "../../database-manager";
+import { GraphApi } from "../../graph-api";
+import { MigratorService } from "../../migrator-service";
+import { MigrateOneNote } from "../migration/migrate-onenote.service";
+import { TMSettings } from "../../tm.settings";
+export declare class RemigrateOneNote {
+    private graphApi;
+    private appState;
+    private requestApi;
+    oneNoteService: MigrateOneNote;
+    reMigrationResult: any;
+    private SourceTokenName;
+    private TargetTokenName;
+    private SourceTeamsTokenName;
+    private TargetTeamsTokenName;
+    private SourceOneNoteTokenName;
+    private TargetOneNoteTokenName;
+    private ChannelsInfo;
+    migrationService: MigratorService;
+    tmSettings: TMSettings;
+    dbManager: SQLDBManager;
+    constructor(graphApi: GraphApi, appState: AppState, requestApi: RequestApi);
+    reStartOneNoteTab(teamSetting: any, srcChannel: any, trgtChannel: any, actionMsg: any): Promise<void>;
+    getRestartOneNoteFolderPath(teamSetting: any, result: any, srcChannel: any, trgtChannel: any, actionMsg: any): Promise<void>;
+    OneNoteServiceInputData(actionRst: any, srcChannel: any, trgtChannel: any): Promise<void>;
+    retryOneNoteFile(teamSetting: any, actionResult: any, actionMsg: any, reMigrationResult: any): Promise<void>;
+    retryChnlOneNoteTab(teamSetting: any, actionResult: any, actionMsg: any, reMigrationResult: any): Promise<void>;
+    retryChannelOneNoteTab(teamSetting: any, actionResult: any, actionMsg: any, reMigrationResult: any): Promise<void>;
+    getChannelInfo(teamId: any, channelId: any, tokenName: any): Promise<any>;
+    updateStatus(progressMsg: any, results: any): Promise<void>;
+    reMigrateOneNoteFile(ts: any, srcChannel: any, trgtChannel: any, actionMsg: any, ChnlFiles?: any): Promise<void>;
+}

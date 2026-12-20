@@ -1,0 +1,2567 @@
+{
+  "UserTableColumns": [
+    {
+      "ColumnName": "Id",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "UserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "UserRole",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TenantId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Name",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "UserPermissions",
+      "ColumnType": "String"
+    }
+  ],
+  "ScheduleTableColumns": [
+    {
+      "ColumnName": "ScheduleId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Schedule",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "ActionName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Input",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "LastRunTime",
+      "ColumnType": "DateTimeString"
+    },
+    {
+      "ColumnName": "LastRunStatus",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Title",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Description",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "NextRunTime",
+      "ColumnType": "DateTimeString"
+    },
+    {
+      "ColumnName": "LibraryKey",
+      "ColumnType": "string"
+    },
+    {
+      "ColumnName": "Type",
+      "ColumnType": "string"
+    },
+    {
+      "ColumnName": "Key",
+      "ColumnType": "string"
+    },
+    {
+      "ColumnName": "CreatedTime",
+      "ColumnType": "DateTimeString"
+    },
+    {
+      "ColumnName": "LastUpdatedTime",
+      "ColumnType": "DateTimeString"
+    },
+    {
+      "ColumnName": "IndexFileName",
+      "ColumnType": "string"
+    },
+    {
+      "ColumnName": "StartTime",
+      "ColumnType": "DateTimeString"
+    }
+  ],
+  "TokenTableColumns": [
+    {
+      "ColumnName": "key",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "value",
+      "ColumnType": "String"
+    }
+  ],
+  "ScheduleInfoTableColumns": [
+    {
+      "ColumnName": "ScheduleId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "value",
+      "ColumnType": "String"
+    }
+  ],
+  "AccountTableColumns": [
+    {
+      "ColumnName": "userId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "value",
+      "ColumnType": "String"
+    }
+  ],
+  "GroupMailMigrationTableColumns": [
+    {
+      "ColumnName": "JobId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupMail",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupSiteUrl",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetGroupMail",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetGroupSiteUrl",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceMailId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceMailKey",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Message",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceItemId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceItemClass",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "LastUpdatedTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Status",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "StatusCode",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "columnType": "String"
+    }
+
+  ],
+  "SpMigrationTableColumns": [
+    {
+      "ColumnName": "SourceSiteUrl",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetSiteUrl",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Status",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Key",
+      "ColumnType": "String"
+    }
+  ],
+  "SpMigrationJobColumns": [
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Value",
+      "ColumnType": "String"
+    }
+  ],
+  "SpMigrationColumns": [
+    {
+      "ColumnName": "key_Setting",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Value",
+      "ColumnType": "String"
+    }
+  ],
+  "HistoryTableColumns": [
+    {
+      "ColumnName": "ScheduleId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "value",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "CreatedDateTime",
+      "ColumnType": "String"
+    }
+  ],
+
+  //
+  "MigratedSP_ListItemsColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Key",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "MigratedSP_LibraryFilesColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Key",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "MigratedSP_LibraryFoldersColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Key",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "MigratedTermGroupsDetailsColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Key",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "SpFileManifestColumns": [
+    {
+      "ColumnName": "Key",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Value",
+      "ColumnType": "String"
+    }
+  ],
+  "MigratedSP_WebPartsColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Key",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "TeamOneNoteDataColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceTeamId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetTeamId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceTeamName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetTeamName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteUrl",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetSiteUrl",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceNoteFolderPath",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetNoteFolderPath",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceNoteUrlPath",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetNoteUrlPath",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceNoteSplitPath",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetNoteSplitPath",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteCollection",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetSiteCollection",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceTeamDetails",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetTeamDetails",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Message",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Status",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "StatusCode",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "TeamsChannelOneNoteDataColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceTeamId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetTeamId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceChannelId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetChannelId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceTeamName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetTeamName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetSiteName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceChannelName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetChannelName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteType",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetSiteType",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceTabId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetTabId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteUrl",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetSiteUrl",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceNoteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetNoteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceNoteFolderPath",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetNoteFolderPath",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceNoteUrlPath",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetNoteUrlPath",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceNoteSplitPath",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetNoteSplitPath",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteCollection",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetSiteCollection",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceTeamDetails",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetTeamDetails",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "IsDefaultNote",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Message",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Status",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "StatusCode",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "TeamsChannelMappingColumns": [
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceTeamId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetTeamId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceChannelId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetChannelId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteUrl",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetSiteUrl",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "TaskSettingsColumns": [
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TaskType",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TaskStatus",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TaskStatusCode",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SchemaVersion",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TaskCreatedTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TaskLastRunTime",
+      "ColumnType": "String"
+    },
+    //{
+    //  "ColumnName": "TaskLastReRunTime",
+    //  "ColumnType": "String"
+    //},
+    {
+      "ColumnName": "TotalMigratedFileSize",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "IsUsersMappingEdit",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceTenantId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetTenantId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUPN",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetUPN",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "PriorityTaskTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TaskRetryCount",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TaskRerunCount",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "ErrorsCount",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "WarningsCount",
+      "ColumnType": "String"
+    },
+    //{
+    //  "ColumnName": "AllowToTaskReRun",
+    //  "ColumnType": "String"
+    //},
+    //{
+    //  "ColumnName": "AllowIncrementalMigration",
+    //  "ColumnType": "String"
+    //},
+    //{
+    //  "ColumnName": "AllowRetry",
+    //  "ColumnType": "String"
+    //},
+    //{
+    //  "ColumnName": "AllowRestart",
+    //  "ColumnType": "String"
+    //},
+    {
+      "ColumnName": "PrimaryKey",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "ResourceType",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "ResourceId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "RetrySettings",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "ParentTaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Action",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "SharePoint_ListSettingsColumns": [
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceListId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "SharePoint_LibrarySettingsColumns": [
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceLibraryId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "SharePointSiteSettingsColumns": [
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "Site_ActionResultsColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Action",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "StatusCode",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "List_ActionResultsColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceItemName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Action",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "StatusCode",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "Library_ActionResultsColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceItemName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Action",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "StatusCode",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "SharePoint_GroupUsersResultColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "StatusCode",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "SitePermissionResultColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "StatusCode",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "SiteSecurityGroupResultColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "GroupName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Action",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "StatusCode",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "ContentTypeResultColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "ContentTypeId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "StatusCode",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "ListPermissionResultColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceListId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "GroupName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Type",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "StatusCode",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "DocumentPermissionResultColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceLibraryId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "GroupName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Type",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "StatusCode",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "ListItemResultColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceListName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceListId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceItemId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "IsLookUpField",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Action",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "StatusCode",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "LibraryFilesResultColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "LibraryName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceLibraryId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceFileId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceItemId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "IsLookUpField",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Action",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "StatusCode",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "ApplicationUsersMappingColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserMail",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetUserName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetUserMail",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "NotRequiredUsersMappingColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserMail",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "SitePagesResultColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourcePageId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "StatusCode",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "NotMappedUsersColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "UserPrincipleName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Email",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "TermGroupResultsColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceTermGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceTermGroupName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "StatusCode",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "TermSet_ActionResultsColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceTermGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceItemId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceItemName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "StatusCode",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "TermSet_TermsResultsColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceTermGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceTermSetId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceTermId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TermName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TermPath",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "StatusCode",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "ApplicationGroupsMappingColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupMail",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupType",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "IsSourceSecurityGroup",
+      "ColumnType": "Boolean"
+    },
+    {
+      "ColumnName": "IsSourceMailEnabledGroup",
+      "ColumnType": "Boolean"
+    },
+    {
+      "ColumnName": "TargetGroupName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetGroupMail",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetGroupType",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "IsTargetSecurityGroup",
+      "ColumnType": "Boolean"
+    },
+    {
+      "ColumnName": "IsTargetMailEnabledGroup",
+      "ColumnType": "Boolean"
+    },
+    {
+      "ColumnName": "SourceGroupDetails",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetGroupDetails",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "ApplicationTermGroupsMappingColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SiteCollectionGroup",
+      "ColumnType": "Boolean"
+    },
+    {
+      "ColumnName": "TargetGroupName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "NotRequiredGroupsMappingColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupMail",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "SourceTenantSitesColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SiteName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SiteUrl",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SiteTemplate",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "IsHubSite",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SiteAddress",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "GroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "IsGroupEnabled",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "IsTeamEnabled",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "TargetTenantSitesColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SiteName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SiteUrl",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SiteTemplate",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "IsHubSite",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SiteAddress",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "GroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "IsGroupEnabled",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "IsTeamEnabled",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+
+  //Indexed Columns
+  "TaskSettingsIndexedColumns": [
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    }
+  ],
+  "SharePointSiteSettingsIndexedColumns": [
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    }
+  ],
+  "SharePoint_ListSettingsIndexedColumns": [
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceListId",
+      "ColumnType": "String"
+    }
+  ],
+  "SharePoint_LibrarySettingsIndexedColumns": [
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceLibraryId",
+      "ColumnType": "String"
+    }
+  ],
+  "Site_ActionResultsIndexedColumns": [
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Action",
+      "ColumnType": "String"
+    }
+  ],
+  "List_ActionResultsIndexedColumns": [
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceItemName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Action",
+      "ColumnType": "String"
+    }
+  ],
+  "Library_ActionResultsIndexedColumns": [
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceItemName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Action",
+      "ColumnType": "String"
+    }
+  ],
+  "SharePoint_GroupUsersResultIndexedColumns": [
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserId",
+      "ColumnType": "String"
+    }
+  ],
+  "SitePermissionResultIndexedColumns": [
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserId",
+      "ColumnType": "String"
+    }
+  ],
+  "SiteSecurityGroupResultIndexedColumns": [
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "GroupName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Action",
+      "ColumnType": "String"
+    }
+  ],
+  "ContentTypeResultIndexedColumns": [
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "ContentTypeId",
+      "ColumnType": "String"
+    }
+  ],
+  "ListPermissionResultIndexedColumns": [
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceListId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "GroupName",
+      "ColumnType": "String"
+    }
+  ],
+  "DocumentPermissionResultIndexedColumns": [
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceLibraryId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "GroupName",
+      "ColumnType": "String"
+    }
+  ],
+  "ListItemResultIndexedColumns": [
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceListId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceItemId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Action",
+      "ColumnType": "String"
+    }
+  ],
+  "LibraryFilesResultIndexedColumns": [
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceLibraryId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceFileId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Action",
+      "ColumnType": "String"
+    }
+  ],
+  "SitePagesResultIndexedColumns": [
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourcePageId",
+      "ColumnType": "String"
+    }
+  ],
+  "NotMappedUsersIndexedColumns": [
+    {
+      "ColumnName": "UserPrincipleName",
+      "ColumnType": "String"
+    }
+  ],
+  "TermGroupResultsIndexedColumns": [
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceTermGroupId",
+      "ColumnType": "String"
+    }
+  ],
+  "TermSet_ActionResultsIndexedColumns": [
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceTermGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceItemId",
+      "ColumnType": "String"
+    }
+  ],
+  "TermSet_TermsResultsIndexedColumns": [
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceTermGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceTermSetId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceTermId",
+      "ColumnType": "String"
+    }
+  ],
+  "SourceTenantSitesIndexedColumns": [
+    {
+      "ColumnName": "SiteUrl",
+      "ColumnType": "String"
+    }
+  ],
+  "TargetTenantSitesIndexedColumns": [
+    {
+      "ColumnName": "SiteUrl",
+      "ColumnType": "String"
+    }
+  ],
+  "MigratedTermGroupsDetailsIndexedColumns": [
+    {
+      "ColumnName": "Key",
+      "ColumnType": "String"
+    }
+  ],
+  "TeamOneNoteDataIndexedColumns": [
+    {
+      "ColumnName": "SourceSiteUrl",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetSiteUrl",
+      "ColumnType": "String"
+    }
+  ],
+  "TeamsChannelOneNoteDataIndexedColumns": [
+    {
+      "ColumnName": "SourceSiteUrl",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetSiteUrl",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceChannelId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetChannelId",
+      "ColumnType": "String"
+    }
+  ],
+  "TeamsChannelMappingIndexedColumns": [
+    {
+      "ColumnName": "SourceSiteUrl",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetSiteUrl",
+      "ColumnType": "String"
+    }
+  ],
+  "StreamSettingsColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "JobId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "StreamSettingsIndexedColumns": [
+    {
+      "ColumnName": "JobId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupId",
+      "ColumnType": "String"
+    }
+  ],
+  "StreamChannelSettingsColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "JobId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceChannelId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "StreamChannelSettingsIndexedColumns": [
+    {
+      "ColumnName": "JobId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceChannelId",
+      "ColumnType": "String"
+    }
+  ],
+  "StreamActionResultsColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "JobId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetTeamId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceChannelId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetChannelFolderId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Action",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Status",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "StatusCode",
+      "ColumnType": "String"
+    }
+  ],
+  "StreamActionResultsIndexedColumns": [
+    {
+      "ColumnName": "JobId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceChannelId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Action",
+      "ColumnType": "String"
+    }
+  ],
+  "StreamGroupUserResultsColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "JobId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetTeamId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Action",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Status",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "StatusCode",
+      "ColumnType": "String"
+    }
+  ],
+  "StreamGroupUserResultsIndexedColumns": [
+    {
+      "ColumnName": "JobId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Action",
+      "ColumnType": "String"
+    }
+  ],
+  "StreamVideoResultsColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "JobId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetTeamId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Action",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceChannelId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetChannelFolderId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceVideoId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetVideoId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Status",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "StatusCode",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "StreamVideoResultsIndexedColumns": [
+    {
+      "ColumnName": "JobId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceChannelId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetChannelFolderId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceVideoId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Action",
+      "ColumnType": "String"
+    }
+  ],
+  "MigratedStreamVideosInfoColumns": [
+
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceTenantId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceVideoId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetTenantId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetVideoId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "MigratedStreamVideosInfoIndexedColumns": [
+    {
+      "ColumnName": "SourceTenantId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceVideoId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetTenantId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetVideoId",
+      "ColumnType": "String"
+    }
+  ],
+  "AppDataSyncSettingsIndexedColumns": [
+
+    {
+      "ColumnName": "TableName",
+      "ColumnType": "String"
+    }
+  ],
+  "AppDataSyncSettingsColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TableName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "LastSyncStartDateTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "LastSyncEndDateTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Status",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "SourceStreamVideosInfoColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Id",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Name",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "PublishedDate",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "VideoInfo",
+      "ColumnType": "String"
+    }
+  ],
+  "SourceStreamVideosInfoIndexedColumns": [
+    {
+      "ColumnName": "Id",
+      "ColumnType": "String"
+    }
+  ],
+
+  "TargetTenantGroupsColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "GroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "GroupName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "GroupMail",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "IsMemberGroup",
+      "ColumnType": "Boolean"
+    },
+    {
+      "ColumnName": "IsTeamExist",
+      "ColumnType": "Boolean"
+    },
+    {
+      "ColumnName": "MailNickName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+
+  "SchedulerDetails": [
+    {
+      "ColumnName": "ActionType",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "LastRunTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "NextTriggerTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "TeamTaskInfoColumns": [
+    {
+      "ColumnName": "Key",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "SharePointListMappingColumns": [
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceTeamId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetTeamId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceChannelId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetChannelId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceListWebUrl",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetListWebUrl",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceListId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetListId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceListName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetListName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteWebUrl",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetSiteWebUrl",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "SchedulerCronicExpression": [
+    {
+      "StartSchedule": "0 */2 * ? * *",
+      "RetrySchedule": "0 */5 * ? * *",
+      "RerunSchedule": "0 */5 * ? * *"
+    }
+  ],
+  "SiteUsersMappingColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceTenantUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserMail",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetTenantUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetUserName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetUserMail",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "SiteUsersMappingIndexedColumns": [
+    {
+      "ColumnName": "SourceTenantUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetTenantUserId",
+      "ColumnType": "String"
+    }
+  ],
+  "SiteGroupsMappingColumns": [
+    {
+      "ColumnName": "ActionTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupMail",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupLookupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupType",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "IsSourceSecurityGroup ",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "IsSourceMailEnabledGroup ",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupDetails ",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetGroupMail",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetGroupLookupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetGroupType",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "IsTargetSecurityGroup ",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "IsTargetMailEnabledGroup ",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetGroupDetails ",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "SiteGroupsMappingIndexedColumns": [
+    {
+      "ColumnName": "SourceGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetGroupId",
+      "ColumnType": "String"
+    }
+  ]
+
+}

@@ -1,0 +1,36 @@
+import { AppState } from "../../appstate";
+import { SQLDBManager } from "../../database-manager";
+import { GraphTokenService } from "../../graph-token";
+import { MigrateCommonUtil } from "../../migration/migrate-common";
+import { MigratorService } from "../../migrator-service";
+import { ImportYammer } from "./import-yammer";
+import { YammerApi } from "../yammer-api";
+import { VivaGRaphApi } from "../viva-graphApi";
+import { YammerCommon } from "../yammer-common";
+export declare class ReMigrateImportYammer {
+    private yammerApiService;
+    private graphTokenService;
+    private appState;
+    private SourceTokenName;
+    private TargetTokenName;
+    reMigrationResult: any;
+    migrationService: MigratorService;
+    mCommonUtil: MigrateCommonUtil;
+    importYammer: ImportYammer;
+    sqlDBManager: SQLDBManager;
+    yammerCommon: YammerCommon;
+    vivaApiService: VivaGRaphApi;
+    constructor(yammerApiService: YammerApi, graphTokenService: GraphTokenService, appState: AppState);
+    retryYammer(reMigrationResult: any): Promise<void>;
+    reStartYammer(reMigrationResult: any): Promise<void>;
+    reRunYammer(reMigrationResult: any): Promise<void>;
+    retryNetworkUsers(actionResult: any, networkSetting: any, actionMsg: any): Promise<void>;
+    retryGroupUsers(actionResult: any, groupSetting: any, networkSetting: any, actionMsg: any): Promise<void>;
+    restartNetworkUsers(remigrationResult: any, networkInfo: any, actionRst: any, actionMsg?: any): Promise<void>;
+    restartNetworkGroups(networkInfo: any, GroupSetting: any, migrationResult: any, actionMsg: any, actionRst: any): Promise<void>;
+    reMigrateGroup(networkInfo: any, group: any, migrationResult: any, prgMsg: any): Promise<void>;
+    restartCompanyGroupUsers(actionRst: any, sourceGrp: any, TragetGrp: any, networkInfo: any, remigrationResult: any, prgMsg: any): Promise<void>;
+    restartGroupUsers(actionRst: any, sourceGrp: any, TragetGrp: any, networkInfo: any, remigrationResult: any, prgMsg: any): Promise<void>;
+    retryBasedOnUnit(networkInfo: any, startDate: any, exportTime: any, actionMsg: any, action?: any, IsUsersMappingEdit?: any, EndDate?: any): Promise<void>;
+    private UpdateStatus;
+}

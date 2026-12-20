@@ -1,0 +1,38 @@
+import { AppState } from "../../appstate";
+import { DBManager } from "../../db-manager";
+import { GraphApi } from "../../graph-api";
+import { KeyedCollection } from "../../utils/KeyedCollection";
+import { SQLDBManager } from "../../database-manager";
+import { PriavateChatUsersData } from "../..";
+import { ChatCommonService } from "../Common/chat-commonservice";
+import { ChatGraphApiService } from "../Common/chat-graphapiservice";
+export declare class MigratePrivateChatHTML {
+    private graphApi;
+    private PrivateChatGraphApi;
+    appState: AppState;
+    actionMsg: string;
+    dbManager: DBManager;
+    targetChatFiles: any[];
+    trgtRecordingFiles: any[];
+    srcRecordingFiles: any[];
+    sourceSharedFiles: any[];
+    SourceTokenName: string;
+    TargetTokenName: string;
+    allMsgslength: number;
+    migratedMsgslength: number;
+    sqldbManager: SQLDBManager;
+    fetchingMsgsLength: number;
+    htmlContent: string;
+    privatechatCommonService: ChatCommonService;
+    PriavateChatUsersData: KeyedCollection<PriavateChatUsersData>;
+    constructor(graphApi: GraphApi, PrivateChatGraphApi: ChatGraphApiService, appState: AppState);
+    migrateChatMessagesasHTMLFile(ps: any, sourceChat: any, targetChat: any, privateChatSettings: any, dateRange: any, actionMsg: any, action: any): Promise<void>;
+    getChatMessagesFromDBBydate(userid: any, chatId: any, startDateStr: any, endDateStr: any, isReturnResolvedMsg: any): Promise<any>;
+    formHTML(bodyContent: any, action: any): Promise<string>;
+    uploadHtmlFile(content: any, targetChat: any): Promise<any>;
+    sendMessage(targetChatId: any, Obj: any, tokenName: any): Promise<any>;
+    migrateChatMessageAsHTML(message: any, ps: any, privateChatSettings: any, sourceChat: any, targetChat: any, sourceChatMemberInfo: any, Obj: any, actionMsg: any, action?: any): Promise<string>;
+    getInlineImageHTML(content: any, actionMsg: any, PrivateChatSettings: any, ps: any, sourceChat: any, targetChat: any): Promise<any>;
+    resolveAttachmentsHTML(msg: any, content: any, actionMsg: any, result: any): Promise<any>;
+    updateStatus(message: any, status?: string, result?: any): Promise<void>;
+}

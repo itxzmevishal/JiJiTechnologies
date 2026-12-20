@@ -1,0 +1,166 @@
+{
+  "ActionClaims": [
+    {
+      "ActionName": "test",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/ExchangeMigration.dll\" \r\n $reportUtil = New-Object ExchangeMigration.Migration \r\n $outvalue=$reportUtil.test() \r\n"
+    },
+    {
+      "ActionName": "SyncMailBoxSettings",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/ExchangeMigration.dll\" \r\n $reportUtil = New-Object ExchangeMigration.Migration \r\n $outvalue=$reportUtil.SyncMailBoxSettings($input) \r\n"
+    },
+    {
+      "ActionName": "SyncRules",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/ExchangeMigration.dll\" \r\n $reportUtil = New-Object ExchangeMigration.Migration \r\n $outvalue=$reportUtil.SyncRules($input) \r\n"
+    },
+    {
+      "ActionName": "SyncDefaultMailFolderItems",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/ExchangeMigration.dll\" \r\n $reportUtil = New-Object ExchangeMigration.Migration \r\n $outvalue=$reportUtil.SyncDefaultMailFolderItems($input) \r\n"
+    },
+    {
+      "ActionName": "SyncCustomMailFolderItems",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/ExchangeMigration.dll\" \r\n $reportUtil = New-Object ExchangeMigration.Migration \r\n $outvalue=$reportUtil.SyncCustomMailFolderItems($input) \r\n"
+    },
+    {
+      "ActionName": "SyncDefaultTaskFolderItems",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/ExchangeMigration.dll\" \r\n $reportUtil = New-Object ExchangeMigration.Migration \r\n $outvalue=$reportUtil.SyncDefaultTaskFolderItems($input) \r\n"
+    },
+    {
+      "ActionName": "SyncCustomTaskFolderItems",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/ExchangeMigration.dll\" \r\n $reportUtil = New-Object ExchangeMigration.Migration \r\n $outvalue=$reportUtil.SyncCustomTaskFolderItems($input) \r\n"
+    },
+    {
+      "ActionName": "SyncDefaultCalendarItems",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/ExchangeMigration.dll\" \r\n $reportUtil = New-Object ExchangeMigration.Migration \r\n $outvalue=$reportUtil.SyncDefaultCalendarItems($input) \r\n"
+    },
+    {
+      "ActionName": "SyncCustomCalendarItems",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/ExchangeMigration.dll\" \r\n $reportUtil = New-Object ExchangeMigration.Migration \r\n $outvalue=$reportUtil.SyncCustomCalendarItems($input) \r\n"
+    },
+    {
+      "ActionName": "SyncDefaultContactItems",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/ExchangeMigration.dll\" \r\n $reportUtil = New-Object ExchangeMigration.Migration \r\n $outvalue=$reportUtil.SyncDefaultContactItems($input) \r\n"
+    },
+    {
+      "ActionName": "SyncCustomContactItems",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/ExchangeMigration.dll\" \r\n $reportUtil = New-Object ExchangeMigration.Migration \r\n $outvalue=$reportUtil.SyncCustomContactItems($input) \r\n"
+    },
+    {
+      "ActionName": "SyncPublicFolders",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/ExchangeMigration.dll\" \r\n $reportUtil = New-Object ExchangeMigration.Migration \r\n $outvalue=$reportUtil.SyncPublicFolders($input) \r\n"
+    },
+    {
+      "ActionName": "MigrateMailBoxSettings",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/ExchangeMigration.dll\" \r\n $reportUtil = New-Object ExchangeMigration.Migration \r\n $outvalue=$reportUtil.MigrateMailBoxSettings($input) \r\n"
+    },
+    {
+      "ActionName": "MigrateRules",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/ExchangeMigration.dll\" \r\n $reportUtil = New-Object ExchangeMigration.Migration \r\n $outvalue=$reportUtil.MigrateRules($input) \r\n"
+    },
+    {
+      "ActionName": "MigrateDefaultMailFolderItems",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/ExchangeMigration.dll\" \r\n $reportUtil = New-Object ExchangeMigration.Migration \r\n $outvalue=$reportUtil.MigrateDefaultMailFolderItems($input) \r\n"
+    },
+    {
+      "ActionName": "MigrateCustomMailFolderItems",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/ExchangeMigration.dll\" \r\n $reportUtil = New-Object ExchangeMigration.Migration \r\n $outvalue=$reportUtil.MigrateCustomMailFolderItems($input) \r\n"
+    },
+    {
+      "ActionName": "MigrateDefaultTaskFolderItems",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/ExchangeMigration.dll\" \r\n $reportUtil = New-Object ExchangeMigration.Migration \r\n $outvalue=$reportUtil.MigrateDefaultTaskFolderItems($input) \r\n"
+    },
+    {
+      "ActionName": "MigrateCustomTaskFolderItems",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/ExchangeMigration.dll\" \r\n $reportUtil = New-Object ExchangeMigration.Migration \r\n $outvalue=$reportUtil.MigrateCustomTaskFolderItems($input) \r\n"
+    },
+    {
+      "ActionName": "MigrateDefaultCalendarItems",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/ExchangeMigration.dll\" \r\n $reportUtil = New-Object ExchangeMigration.Migration \r\n $outvalue=$reportUtil.MigrateDefaultCalendarItems($input) \r\n"
+    },
+    {
+      "ActionName": "MigrateCustomCalendarItems",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/ExchangeMigration.dll\" \r\n $reportUtil = New-Object ExchangeMigration.Migration \r\n $outvalue=$reportUtil.MigrateCustomCalendarItems($input) \r\n"
+    },
+    {
+      "ActionName": "MigrateDefaultContactItems",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/ExchangeMigration.dll\" \r\n $reportUtil = New-Object ExchangeMigration.Migration \r\n $outvalue=$reportUtil.MigrateDefaultContactItems($input) \r\n"
+    },
+    {
+      "ActionName": "MigrateCustomContactItems",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/ExchangeMigration.dll\" \r\n $reportUtil = New-Object ExchangeMigration.Migration \r\n $outvalue=$reportUtil.MigrateCustomContactItems($input) \r\n"
+    },
+    {
+      "ActionName": "MigratePublicFolderItems",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/ExchangeMigration.dll\" \r\n $reportUtil = New-Object ExchangeMigration.Migration \r\n $outvalue=$reportUtil.MigratePublicFolderItems($input) \r\n"
+    }
+
+  ]
+}

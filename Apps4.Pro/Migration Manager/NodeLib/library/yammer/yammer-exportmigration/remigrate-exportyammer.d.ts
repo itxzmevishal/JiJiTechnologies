@@ -1,0 +1,31 @@
+import { MigratorService } from "../../migrator-service";
+import { YammerApi } from '../yammer-api';
+import { GraphTokenService } from '../../graph-token';
+import { AppState } from '../../';
+import { MigrateCommonUtil } from "../../migration/migrate-common";
+import { SQLDBManager } from "../../database-manager";
+import { ExportYammer } from "./export-yammer";
+import { GraphApi } from "../../graph-api";
+export declare class ReMigrateExportYammer {
+    private yammerApiService;
+    private graphTokenService;
+    private appState;
+    private SourceTokenName;
+    private TargetTokenName;
+    reMigrationResult: any;
+    migrationService: MigratorService;
+    mCommonUtil: MigrateCommonUtil;
+    exportYammer: ExportYammer;
+    sqlDBManager: SQLDBManager;
+    GraphApi: GraphApi;
+    yammerCommon: any;
+    constructor(yammerApiService: YammerApi, graphTokenService: GraphTokenService, appState: AppState);
+    retryYammer(reMigrationResult: any): Promise<void>;
+    reStartYammer(reMigrationResult: any): Promise<void>;
+    reStartLikesAndBestReply(networkSetting: any, actionResult: any, actionMsg: any): Promise<void>;
+    reRunYammer(reMigrationResult: any): Promise<void>;
+    reRunLikesAndBestReply(networkSetting: any, actionMsg: any): Promise<void>;
+    retryNetworkUsers(actionResult: any, networkSetting: any, actionMsg: any): Promise<void>;
+    restartNetworkGroups(networkInfo: any, GroupSetting: any, migrationResult: any, actionMsg: any, actionRst: any): Promise<void>;
+    retryBasedOnUnit(networkInfo: any, startDate: any, exportTime: any, actionMsg: any, IsUsersMappingEdit?: any, action?: any, EndDate?: any): Promise<void>;
+}

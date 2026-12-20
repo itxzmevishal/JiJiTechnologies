@@ -1,0 +1,37 @@
+import { GraphApi } from '../graph-api';
+import { AppState } from '../appstate';
+import { TMSettings } from '../tm.settings';
+import { SQLDBManager } from '../database-manager';
+export declare class MigrateClassTeamAssignments {
+    private migrationGraphApi;
+    private appState;
+    tmSettings: TMSettings;
+    SQLDbmanager: SQLDBManager;
+    SourceAssignTokenName: string;
+    TargetAssignTokenName: string;
+    SourceGraphToken: string;
+    TargetGraphToken: string;
+    statuscode: string;
+    constructor(migrationGraphApi: GraphApi, appState: AppState);
+    migrateClassTeamAssignments(ts: any, actionMsg: any): Promise<void>;
+    migrateAssignment(srcassignment: any, ts: any, actionMsg: any): Promise<import("..").ActionResults>;
+    updateAssignmentdetails(response: any, ts: any, actionMsg: any): Promise<void>;
+    assignmentSubmission(result: any, actionMsg: any): Promise<void>;
+    assignmentSubmissionResource(submission: any, trgtsubmissions: any, result: any, msg: any): Promise<void>;
+    setCategories(data: any, actionMsg: any): Promise<void>;
+    assignmentPublish(data: any, actionMsg: any): Promise<void>;
+    migrateRubrics(data: any, actionMsg: any): Promise<void>;
+    migrateResource(data: any, actionMsg: any): Promise<void>;
+    resource_downUpl(reso: any, targetfolderUrl: any, result: any, fileResult: any, actionMsg: any): Promise<void>;
+    updateFileResult(fileResult: any, res: any): Promise<void>;
+    assignmentDefaultSettings(data: any, actionMsg: any): Promise<void>;
+    getNotificationUrl(srcTeamId: any, trgtTeamId: any, srcUrl: any): Promise<any>;
+    assignmentSettings(data: any, actionMsg: any): Promise<void>;
+    submitAssignments(data: any, sourceSubmission: any, actionMsg: any): Promise<void>;
+    updateOutcomes(data: any, actionMsg: any): Promise<void>;
+    returnAssignmentSubmission(data: any, sourceSubmission: any, actionMsg: any): Promise<void>;
+    checkReturnorReassign(returnDateTime: any, reassignDateTime: any, submitDateTime: any): Promise<boolean>;
+    uploadLargeFile(buffer: any, file: any, uploadUrl: any, msg: any): Promise<any>;
+    deletelocalFile(filePath: any): Promise<void>;
+    private _sleep;
+}

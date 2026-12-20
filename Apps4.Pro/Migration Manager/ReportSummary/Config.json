@@ -1,0 +1,1426 @@
+{
+  "DataBasePath": {
+    "ReportSummaryDBPath": "JiJicoreSvc\\AppData\\MigrationManagerSummary.db",
+    "AppCommonDBPath": "\\Apps4Pro_Migration_Manager_DB.db",
+    "PrivateChatJobDBPath": "JiJicoreSvc\\MigrationManager_DB\\Jobs_DB",
+    "PrivateChatCommonDBPath": "JiJicoreSvc\\AppData\\PrivateChat\\PrivateChat_Common_DB.db",
+    "PrivateChatMessagesDBPath": "JiJicoreSvc\\MigrationManager_DB\\PrivateChatMessages_DB"
+  },
+  "OneDriveSummaryColumns": [
+    {
+      "ColumnName": "SourceUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserMail",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetUserMail",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetUserName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TotalFilesCount",
+      "ColumnType": "Integer"
+    },
+    {
+      "ColumnName": "JobIds",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "JobNames",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "MigrationStatus",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TotalMigratedFilesCount",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "OneNoteFilesCount",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "WhiteboardFilesCount",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "JobLastRunTime",
+      "ColumnType": "String"
+    }
+
+  ],
+
+  "PrivateChatSummaryColumns": [
+    {
+      "ColumnName": "SourceUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserMail",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetUserMail",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetUserName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "JobIds",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "JobNames",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "MigrationStatus",
+      "ColumnType": "String"
+    }
+
+  ],
+  "PrivateChatSummaryIndexedColumns": [
+    {
+      "ColumnName": "SourceUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetUserId",
+      "ColumnType": "String"
+    }
+  ],
+
+  "PrivateChatDetailedSummaryColumns": [
+    {
+      "ColumnName": "SourceUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserMail",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetUserMail",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetUserName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "JobIds",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "JobNames",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "MigrationStatus",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TotalChatMessages",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedChatMessages",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalChatThreads",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedChatThreads",
+      "ColumnType": "Number"
+    }
+    //{
+    //  "ColumnName": "IncludeExternalUserChats",
+    //  "ColumnType": "Boolean"
+    //},
+    //{
+    //  "ColumnName": "MergeMessage",
+    //  "ColumnType": "Boolean"
+    //},
+    //{
+    //  "ColumnName": "IncludeDeltaSync",
+    //  "ColumnType": "Boolean"
+    //}
+
+  ],
+  "PrivateChatDetailedSummaryIndexedColumns": [
+    {
+      "ColumnName": "SourceUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetUserId",
+      "ColumnType": "String"
+    }
+
+  ],
+  "MigratedUserChatsSummaryColumns": [
+    {
+      "ColumnName": "SourceUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserMail",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetUserMail",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetUserName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceChatId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetChatId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceChatLink",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetChatLink",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "ChatTopic",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TotalChatMessages",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedChatMessages",
+      "ColumnType": "Number"
+    }
+
+
+
+  ],
+  "MigratedUserChatsSummaryIndexedColumns": [
+    {
+      "ColumnName": "SourceUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceChatId",
+      "ColumnType": "String"
+    }
+
+  ],
+  "MigratedChatsDetailsSummaryV1Columns": [
+    {
+      "ColumnName": "SourceChatId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetChatId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TaskId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "ResourceType",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceChatLink",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetChatLink",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "ChatTopic",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "ChatType",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TotalChatMessages",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedChatMessages",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "SourceChatMemberNames",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceChatMemberIds",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceChatMemberEmails",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetChatMemberNames",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetChatMemberIds",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetChatMemberEmails",
+      "ColumnType": "String"
+    }
+
+  ],
+  "MigratedChatsDetailsSummaryV1IndexedColumns": [
+    {
+      "ColumnName": "SourceChatId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetChatId",
+      "ColumnType": "String"
+    }
+
+  ],
+  "Apps4ProMigrationManagerRunningVMsColumns": [
+    {
+      "ColumnName": "AppInstanceName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "PrivateChatDetails",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TeamDetails",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "StreamDetails",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "GroupDetails",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "YammerDetails",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "OneDriveDetails",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "PlanDetails",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "StreamOnSharePointDetails",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SharePointDetails",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Status",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "Apps4ProMigrationManagerRunningVMsIndexedColumns": [
+    {
+      "ColumnName": "AppInstanceName",
+      "ColumnType": "String"
+    }
+  ],
+
+  "PrivateChatsInfoFromAllRunningVMsColumns": [
+    {
+      "ColumnName": "AppInstanceName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "JobIds",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "JobNames",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceChatId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetChatId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserMail",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetUserName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetUserMail",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TotalCount",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "MigratedCount",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "LastFetchDateTime",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Status",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserIds",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "PrivateChatsInfoFromAllRunningVMsIndexedColumns": [
+    {
+      "ColumnName": "AppInstanceName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceChatId",
+      "ColumnType": "String"
+    }
+
+  ],
+
+  "PlannerSummaryColumns": [
+    {
+      "ColumnName": "SourceGroupName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourcePlanName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourcePlanId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetGroupName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetPlanName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetPlanId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "JobNames",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "JobIds",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "MigrationStatus",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "GroupCreationApproach",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TotalNoOfTasksinSource",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalNumberofTasksMigrated",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "ErrorCount",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "IsTeamsAssociatedinSource",
+      "ColumnType": "Boolean"
+    },
+    {
+      "ColumnName": "IsTeamsAssociatedinTarget",
+      "ColumnType": "Boolean"
+    }
+
+
+  ],
+
+  "TeamsSummaryColumns": [
+    {
+      "ColumnName": "SourceTeamName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceTeamId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetTeamName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetTeamId",
+      "ColumnType": "String"
+    },
+    //{
+    //  "ColumnName": "JobName",
+    //  "ColumnType": "String"
+    //}
+    {
+      "ColumnName": "MigrationApproach",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "IsArchivedTeam",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TotalChannels",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedChannels",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedStandardChannels",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedPrivateChannels",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedSharedChannels",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalStandardChannels",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalPrivateChannels",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalSharedChannels",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalConversations",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedConversations",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalFiles",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedFiles",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalOfficeTabs",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedOfficeTabs",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalWebsiteTabs",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedWebsiteTabs",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalWikiTabs",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedWikiTabs",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalOnenoteTabs",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedOnenoteTabs",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalPlannerTabs",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedPlannerTabs",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalWhiteboardTabs",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedWhiteboardTabs",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "MigrationStatus",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "ErrorCount",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "AppInstanceName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TaskType",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+  ],
+  "TeamsDetailedSummaryColumns": [
+    {
+      "ColumnName": "SourceTeamName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceTeamId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetTeamName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetTeamId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "MigrationApproach",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "IsArchivedTeam",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TotalChannels",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedChannels",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedStandardChannels",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedPrivateChannels",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedSharedChannels",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalConversations",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedConversations",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalFiles",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedFiles",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalWikiTabs",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedWikiTabs",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalOnenoteTabs",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedOnenoteTabs",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalPlannerTabs",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedPlannerTabs",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalWhiteboardTabs",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedWhiteboardTabs",
+      "ColumnType": "Number"
+    },
+    //{
+    //  "ColumnName": "JobName",
+    //  "ColumnType": "String"
+    //},
+    {
+      "ColumnName": "MigrationStatus",
+      "ColumnType": "String"
+    }
+  ],
+  "SharePointSiteSummaryColumns": [
+    {
+      "ColumnName": "SourceSiteName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteUrl",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteType",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetSiteName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetSiteUrl",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetSiteType",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteSize",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetSiteSize",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "MigrationStatus",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "MigrationApproach",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "IsHubSite",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "MigrateExternalUserPermission",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TotalDocumentLibraries",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "MigratedDocumentLibraries",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TotalLists",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "MigratedLists",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TotalSubsites",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "MigratedSubsites",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "MigratedAssociatedSites",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TotalFileCount",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedFileCount",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalFolderCount",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedFolderCount",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalListItemCount",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedListItemCount",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "AppInstanceName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "Details",
+      "ColumnType": "String"
+    }
+    //{
+    //  "ColumnName": "JobName",
+    //  "ColumnType": "String"
+    //}
+  ],
+  "SharePointSiteDetailedSummaryColumns": [
+    {
+      "ColumnName": "SourceSiteName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteUrl",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteType",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetSiteName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetSiteUrl",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetSiteType",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "MigrationApproach",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "IsHubSite",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "MigrateExternalUserPermission",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TotalDocumentLibraries",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "MigratedDocumentLibraries",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TotalLists",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "MigratedLists",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TotalSubsites",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "MigratedSubsites",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "MigratedAssociatedSites",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "MigrationStatus",
+      "ColumnType": "String"
+    }
+    //{
+    //  "ColumnName": "JobName",
+    //  "ColumnType": "String"
+    //}
+  ],
+  "AllVMsPrivateChatDetailedSummaryColumns": [
+    {
+      "ColumnName": "SourceUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserMail",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceUserName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetUserMail",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetUserName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "JobIds",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "JobNames",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "AppInstanceNames",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "MigrationStatus",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TotalChatMessages",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedChatMessages",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalChatThreads",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedChatThreads",
+      "ColumnType": "Number"
+    }
+    //{
+    //  "ColumnName": "IncludeExternalUserChats",
+    //  "ColumnType": "Boolean"
+    //},
+    //{
+    //  "ColumnName": "MergeMessage",
+    //  "ColumnType": "Boolean"
+    //},
+    //{
+    //  "ColumnName": "IncludeDeltaSync",
+    //  "ColumnType": "Boolean"
+    //}
+  ],
+
+  //Indexed Columns
+  "TeamsSummaryIndexedColumns": [
+    {
+      "ColumnName": "SourceTeamId",
+      "ColumnType": "String"
+    }
+  ],
+  "TeamsDetailedSummaryIndexedColumns": [
+    {
+      "ColumnName": "SourceTeamId",
+      "ColumnType": "String"
+    }
+  ],
+
+  "AllVMsPrivateChatDetailedSummaryIndexedColumns": [
+    {
+      "ColumnName": "SourceUserId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetUserId",
+      "ColumnType": "String"
+    }
+
+  ],
+  "SharePointSiteSummaryIndexedColumns": [
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    }
+  ],
+  "SharePointSiteDetailedSummaryIndexedColumns": [
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    }
+  ],
+
+  "YammerSummaryColumns": [
+    {
+      "ColumnName": "SourceGroupName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceNetworkId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceNetworkName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetGroupName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetGroupId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetNetworkId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetNetworkName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupMail",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetGroupMail",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceGroupPrivacy",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetGroupPrivacy",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TotalSourceGroupConversationsCount",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TotalMigratedGroupConversationsCount",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TotalSourceGroupFilesCount",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TotalMigratedGroupFilesCount",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "JobNames",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "JobIds",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "MigrationStatus",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "GroupCreationApproach",
+      "ColumnType": "String"
+    }
+  ],
+  "AllVMsTeamDetailedSummaryColumns": [
+    {
+      "ColumnName": "SourceTeamName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceTeamId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetTeamName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetTeamId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "MigrationApproach",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TotalSourceChannel",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedChannel",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalFiles",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedFiles",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalConversation",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedConversation",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalWikiTab",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedWikiTab",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalOnenoteTab",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedOnenoteTab",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalPlannerTab",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedPlannerTab",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalWhiteboardTab",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedWhiteboardTab",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "MigrationStatus",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "ErrorCount",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "AppInstanceName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TaskType",
+      "ColumnType": "String"
+    }
+    //{
+    //  "ColumnName": "JobName",
+    //  "ColumnType": "String"
+    //},
+    //{
+    //  "ColumnName": "JobType",
+    //  "ColumnType": "String"
+    //}
+  ],
+  "AllVMsTeamDetailedSummaryIndexedColumns": [
+    {
+      "ColumnName": "SourceTeamId",
+      "ColumnType": "String"
+    }
+  ],
+  "AllVMsSiteDetailedSummaryColumns": [
+    {
+      "ColumnName": "SourceSiteName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteUrl",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteType",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetSiteName",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetSiteId",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetSiteUrl",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetSiteType",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "MigrationApproach",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "SourceSiteSize",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TargetSiteSize",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "TotalFileCount",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedFileCount",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalListItemCount",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedListItemCount",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalDocumentLibraries",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedDocumentLibraries",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalListsCount",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedListsCount",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalSubsitesCount",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "TotalMigratedSubsitesCount",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "MigratedAssociatedSites",
+      "ColumnType": "Number"
+    },
+    {
+      "ColumnName": "IsHubsite",
+      "ColumnType": "Boolean"
+    },
+    {
+      "ColumnName": "IsMigratedExternalUserPermission",
+      "ColumnType": "Boolean"
+    },
+    {
+      "ColumnName": "MigrationStatus",
+      "ColumnType": "String"
+    },
+    {
+      "ColumnName": "AppInstanceName",
+      "ColumnType": "String"
+    }
+    //{
+    //  "ColumnName": "JobName",
+    //  "ColumnType": "String"
+    //}
+  ],
+  "AllVMsSitetDetailedSummaryIndexedColumns": [
+    {
+      "ColumnName": "SourceSiteId",
+      "ColumnType": "String"
+    }
+  ]
+}

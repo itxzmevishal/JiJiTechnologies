@@ -1,0 +1,234 @@
+{
+  "ActionClaims": [
+    {
+      "ActionName": "Migrate",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.Migration \r\n $outvalue=$reportUtil.migrate($input).GetAwaiter().GetResult() \r\n"
+    },
+    {
+      "ActionName": "MigrateSharePoint",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.Migration \r\n $outvalue=$reportUtil.MigrateSharePoint($input) \r\n"
+    },
+    {
+      "ActionName": "MigrateStream",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object StreamMigration.migrateStream -ArgumentList $input \r\n $outvalue=$reportUtil.MigrateStream($input).GetAwaiter().GetResult() \r\n"
+    },
+    {
+      "ActionName": "ReMigrateStream",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object StreamMigration.ReMigrateStream -ArgumentList $input \r\n $outvalue=$reportUtil.reMigrateStream($input).GetAwaiter().GetResult() \r\n"
+    },
+    {
+      "ActionName": "InstallModule",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.migrationDataProvider \r\n $outvalue=$reportUtil.InstallModule($input) \r\n"
+    },
+    {
+      "ActionName": "GetTenantSites",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.migrationDataProvider \r\n $outvalue=$reportUtil.GetTenantSites($input) \r\n"
+    },
+    {
+      "ActionName": "CreateNewSite",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.Migration \r\n $outvalue=$reportUtil.CreateNewSite($input) \r\n"
+    },
+    {
+      "ActionName": "GetSiteDetails",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.migrationDataProvider \r\n $outvalue=$reportUtil.GetSiteDetails($input) \r\n"
+    },
+    {
+      "ActionName": "GetSiteLists",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.migrationDataProvider \r\n $outvalue=$reportUtil.GetSiteLists($input) \r\n"
+    },
+    {
+      "ActionName": "GetMigrationStatus",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.Migration \r\n $outvalue=$reportUtil.GetMigrationStatus($input) \r\n"
+    },
+    {
+      "ActionName": "GetSiteUsers",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.Migration \r\n $outvalue=$reportUtil.GetSiteUsers($input) \r\n"
+    },
+    {
+      "ActionName": "GetAssociatedHubSites",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.migrationDataProvider \r\n $outvalue=$reportUtil.GetAssociatedHubSites($input).GetAwaiter().GetResult() \r\n"
+    },
+    {
+      "ActionName": "GetHubSites",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.migrationDataProvider \r\n $outvalue=$reportUtil.GetHubSites($input) \r\n"
+    },
+    {
+      "ActionName": "RegisterHubSite",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.Migration \r\n $outvalue=$reportUtil.RegisterHubSite($input).GetAwaiter().GetResult() \r\n"
+    },
+    {
+      "ActionName": "JoinHubSite",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.Migration \r\n $outvalue=$reportUtil.JoinHubSite($input).GetAwaiter().GetResult() \r\n"
+    },
+    {
+      "ActionName": "LargeFileMigrate",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.Migration \r\n $outvalue=$reportUtil.LargeFileMigrate($input).GetAwaiter().GetResult() \r\n"
+    },
+    {
+      "ActionName": "GetSiteUserWithRole",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.Migration \r\n $outvalue=$reportUtil.GetSiteUserWithRole($input) \r\n"
+    },
+    {
+      "ActionName": "AddTenantAdminAsSiteAdmin",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.migrationDataProvider \r\n $outvalue=$reportUtil.AddTenantAdminAsSiteAdmin($input) \r\n"
+    },
+    {
+      "ActionName": "StopMigration",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.Migration \r\n $outvalue=$reportUtil.StopMigration($input) \r\n"
+    },
+    {
+      "ActionName": "GetConnectionStatus",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.migrationDataProvider \r\n $outvalue=$reportUtil.GetConnectionStatus($input) \r\n"
+    },
+    {
+      "ActionName": "GetSubSites",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.migrationDataProvider \r\n $outvalue=$reportUtil.GetSubSites($input) \r\n"
+    },
+    {
+      "ActionName": "DeleteSPInstance",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.Migration \r\n $outvalue=$reportUtil.DeleteSPInstance($input) \r\n"
+    },
+
+    {
+      "ActionName": "SharepointUserValidation",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.migrationDataProvider \r\n $outvalue=$reportUtil.SharepointUserValidation($input) \r\n"
+    },
+    {
+      "ActionName": "SetSiteSettings",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.migrationDataProvider \r\n $outvalue=$reportUtil.SetSiteSettings($input) \r\n"
+    },
+    {
+      "ActionName": "GetSourceandTargetSitesCount",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.migrationDataProvider \r\n $outvalue=$reportUtil.GetSourceandTargetSitesCount($input) \r\n"
+    },
+    {
+      "ActionName": "GetSiteCollectionAdminAndOwners",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.migrationDataProvider \r\n $outvalue=$reportUtil.GetSiteCollectionAdminAndOwners($input) \r\n"
+    },
+    {
+      "ActionName": "AddorRemoveSiteUsers",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.migrationDataProvider \r\n $outvalue=$reportUtil.AddorRemoveSiteUsers($input) \r\n"
+    },
+    {
+      "ActionName": "GetLibraryResponse",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.migrationDataProvider \r\n $outvalue=$reportUtil.GetLibraryResponse($input) \r\n"
+    },
+    {
+      "ActionName": "DeleteLibraryInstance",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.migrationDataProvider \r\n $outvalue=$reportUtil.DeleteLibraryInstance($input) \r\n"
+    },
+    {
+      "ActionName": "CreateNewSiteWithGroup",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.migrationDataProvider \r\n $outvalue=$reportUtil.CreateNewSiteWithGroup($input) \r\n"
+    },
+    {
+      "ActionName": "RefreshSPTokenInfo",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.migrationDataProvider \r\n $outvalue=$reportUtil.RefreshSPTokenInfo() \r\n"
+    },
+    {
+      "ActionName": "GetSourceAndTargetSiteDetails",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/SharepointMigration.dll\" \r\n $reportUtil = New-Object SharepointMigration.migrationDataProvider \r\n $outvalue=$reportUtil.GetSiteListsAndSubsites($input) \r\n"
+    }
+  ],
+  "Roles": {
+    "GlobalAdmin": "*",
+    "Admin": "GetAllScopes,Sync,GenerateReport,ExportReport,GetAllReports,SaveReport,DeleteReport,GetAllSchedule,RunSchedule,AddSchedule,UpdateSchedule,DeleteSchedule,EnableDisableSchedule,GetScheduleHistory,IsEmailSettingConfig,GetAuditSettings,GetLicenseInfo,RunOnceSchedule,GetAllAlerts,SaveAndGetUpdatedAlerts,DeleteAndGetUpdatedAlerts",
+    "User": "GetAllscopes,GenerateReport,GetAllReports,GetAllSchedule,GetScheduleHistory,IsEmailSettingConfig,GetAuditSettings,GetLicenseInfo,GetAllAlerts"
+  }
+}

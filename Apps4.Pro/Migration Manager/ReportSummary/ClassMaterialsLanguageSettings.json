@@ -1,0 +1,437 @@
+[
+  {
+    "Language": "Arabic",
+    "LocaleCode": "ar-SA",
+    "ClassMaterialsTranslated": "مواد الصف"
+  },
+  {
+    "Language": "Azerbaijani",
+    "LocaleCode": "az-Latn-AZ",
+    "ClassMaterialsTranslated": "Sinif Materialları"
+  },
+  {
+    "Language": "Basque",
+    "LocaleCode": "eu-ES",
+    "ClassMaterialsTranslated": "Ikasgelako Materialak"
+  },
+  {
+    "Language": "Bosnian (Latin)",
+    "LocaleCode": "bs-Latn-BA",
+    "ClassMaterialsTranslated": "Materijali za razred"
+  },
+  {
+    "Language": "Bulgarian",
+    "LocaleCode": "bg-BG",
+    "ClassMaterialsTranslated": "Учебни материали"
+  },
+  {
+    "Language": "Catalan",
+    "LocaleCode": "ca-ES",
+    "ClassMaterialsTranslated": "Materials de classe"
+  },
+
+  {
+    "Language": "Chinese (Simplified)",
+    "LocaleCode": "zh-CN",
+    "ClassMaterialsTranslated": "课程材料"
+  },
+  {
+    "Language": "Chinese (Simplified)",
+    "LocaleCode": "zh-CN",
+    "ClassMaterialsTranslated": "课堂材料"
+  },
+
+  {
+    "Language": "Chinese (Traditional)",
+    "LocaleCode": "zh-TW",
+    "ClassMaterialsTranslated": "課程教材"
+  },
+  {
+    "Language": "Chinese (Traditional)",
+    "LocaleCode": "zh-TW",
+    "ClassMaterialsTranslated": "課堂教材"
+  },
+
+  {
+    "Language": "Croatian",
+    "LocaleCode": "hr-HR",
+    "ClassMaterialsTranslated": "Materijali za razred"
+  },
+  {
+    "Language": "Czech",
+    "LocaleCode": "cs-CZ",
+    "ClassMaterialsTranslated": "Materiály třídy"
+  },
+  {
+    "Language": "Danish",
+    "LocaleCode": "da-DK",
+    "ClassMaterialsTranslated": "Klassematerialer"
+  },
+  {
+    "Language": "Dari",
+    "LocaleCode": "prs-AF",
+    "ClassMaterialsTranslated": "مواد صنف"
+  },
+  {
+    "Language": "Dutch",
+    "LocaleCode": "nl-NL",
+    "ClassMaterialsTranslated": "Lesmateriaal"
+  },
+
+  {
+    "Language": "English (US)",
+    "LocaleCode": "en-US",
+    "ClassMaterialsTranslated": "Class Materials"
+  },
+  {
+    "Language": "English (UK)",
+    "LocaleCode": "en-GB",
+    "ClassMaterialsTranslated": "Class Materials"
+  },
+  {
+    "Language": "English (Australia)",
+    "LocaleCode": "en-AU",
+    "ClassMaterialsTranslated": "Class Materials"
+  },
+  {
+    "Language": "English (Canada)",
+    "LocaleCode": "en-CA",
+    "ClassMaterialsTranslated": "Class Materials"
+  },
+
+  {
+    "Language": "Estonian",
+    "LocaleCode": "et-EE",
+    "ClassMaterialsTranslated": "Klassi materjalid"
+  },
+
+  {
+    "Language": "Finnish",
+    "LocaleCode": "fi-FI",
+    "ClassMaterialsTranslated": "Luokkamateriaali"
+  },
+  {
+    "Language": "Finnish",
+    "LocaleCode": "fi-FI",
+    "ClassMaterialsTranslated": "Luokan materiaalit"
+  },
+
+  {
+    "Language": "French (France)",
+    "LocaleCode": "fr-FR",
+    "ClassMaterialsTranslated": "Matériel de classe"
+  },
+  {
+    "Language": "French (Canada)",
+    "LocaleCode": "fr-CA",
+    "ClassMaterialsTranslated": "Matériel de classe"
+  },
+  {
+    "Language": "French (Belgium)",
+    "LocaleCode": "fr-BE",
+    "ClassMaterialsTranslated": "Matériel de classe"
+  },
+  {
+    "Language": "French (Switzerland)",
+    "LocaleCode": "fr-CH",
+    "ClassMaterialsTranslated": "Matériel de classe"
+  },
+
+  {
+    "Language": "Galician",
+    "LocaleCode": "gl-ES",
+    "ClassMaterialsTranslated": "Materiais da clase"
+  },
+
+  {
+    "Language": "German",
+    "LocaleCode": "de-DE",
+    "ClassMaterialsTranslated": "Kursmaterialien"
+  },
+  {
+    "Language": "German",
+    "LocaleCode": "de-DE",
+    "ClassMaterialsTranslated": "Unterrichtsmaterial"
+  },
+  {
+    "Language": "German (Austria)",
+    "LocaleCode": "de-AT",
+    "ClassMaterialsTranslated": "Kursmaterialien"
+  },
+  {
+    "Language": "German (Switzerland)",
+    "LocaleCode": "de-CH",
+    "ClassMaterialsTranslated": "Kursmaterialien"
+  },
+
+  {
+    "Language": "Greek",
+    "LocaleCode": "el-GR",
+    "ClassMaterialsTranslated": "Υλικό τάξης"
+  },
+
+  {
+    "Language": "Hebrew",
+    "LocaleCode": "he-IL",
+    "ClassMaterialsTranslated": "חומרי שיעור"
+  },
+  {
+    "Language": "Hebrew",
+    "LocaleCode": "he-IL",
+    "ClassMaterialsTranslated": "חומרי כיתה"
+  },
+
+  {
+    "Language": "Hindi",
+    "LocaleCode": "hi-IN",
+    "ClassMaterialsTranslated": "कक्षा सामग्री"
+  },
+  {
+    "Language": "Hungarian",
+    "LocaleCode": "hu-HU",
+    "ClassMaterialsTranslated": "Osztályanyagok"
+  },
+  {
+    "Language": "Icelandic",
+    "LocaleCode": "is-IS",
+    "ClassMaterialsTranslated": "Námsgögn bekkjarins"
+  },
+  {
+    "Language": "Indonesian",
+    "LocaleCode": "id-ID",
+    "ClassMaterialsTranslated": "Materi Kelas"
+  },
+  {
+    "Language": "Irish",
+    "LocaleCode": "ga-IE",
+    "ClassMaterialsTranslated": "Ábhair Ranga"
+  },
+
+  {
+    "Language": "Italian",
+    "LocaleCode": "it-IT",
+    "ClassMaterialsTranslated": "Materiali della classe"
+  },
+  {
+    "Language": "Italian",
+    "LocaleCode": "it-IT",
+    "ClassMaterialsTranslated": "Materiali del corso"
+  },
+
+  {
+    "Language": "Japanese",
+    "LocaleCode": "ja-JP",
+    "ClassMaterialsTranslated": "授業用資料"
+  },
+  {
+    "Language": "Japanese",
+    "LocaleCode": "ja-JP",
+    "ClassMaterialsTranslated": "クラス資料"
+  },
+
+  {
+    "Language": "Kannada",
+    "LocaleCode": "kn-IN",
+    "ClassMaterialsTranslated": "ತರಗತಿ ವಸ್ತುಗಳು"
+  },
+  {
+    "Language": "Kazakh",
+    "LocaleCode": "kk-KZ",
+    "ClassMaterialsTranslated": "Сынып материалдары"
+  },
+  {
+    "Language": "Korean",
+    "LocaleCode": "ko-KR",
+    "ClassMaterialsTranslated": "수업 자료"
+  },
+  {
+    "Language": "Latvian",
+    "LocaleCode": "lv-LV",
+    "ClassMaterialsTranslated": "Klases materiāli"
+  },
+  {
+    "Language": "Lithuanian",
+    "LocaleCode": "lt-LT",
+    "ClassMaterialsTranslated": "Klasės medžiaga"
+  },
+  {
+    "Language": "Macedonian",
+    "LocaleCode": "mk-MK",
+    "ClassMaterialsTranslated": "Материјали за час"
+  },
+  {
+    "Language": "Malay",
+    "LocaleCode": "ms-MY",
+    "ClassMaterialsTranslated": "Bahan Kelas"
+  },
+  {
+    "Language": "Malayalam",
+    "LocaleCode": "ml-IN",
+    "ClassMaterialsTranslated": "ക്ലാസ് വസ്തുക്കൾ"
+  },
+  {
+    "Language": "Marathi",
+    "LocaleCode": "mr-IN",
+    "ClassMaterialsTranslated": "वर्ग साहित्य"
+  },
+  {
+    "Language": "Norwegian (Bokmål)",
+    "LocaleCode": "nb-NO",
+    "ClassMaterialsTranslated": "Klassemateriell"
+  },
+  {
+    "Language": "Polish",
+    "LocaleCode": "pl-PL",
+    "ClassMaterialsTranslated": "Materiały klasowe"
+  },
+
+  {
+    "Language": "Portuguese (Brazil)",
+    "LocaleCode": "pt-BR",
+    "ClassMaterialsTranslated": "Materiais da classe"
+  },
+  {
+    "Language": "Portuguese (Brazil)",
+    "LocaleCode": "pt-BR",
+    "ClassMaterialsTranslated": "Materiais de Aula"
+  },
+
+  {
+    "Language": "Portuguese (Portugal)",
+    "LocaleCode": "pt-PT",
+    "ClassMaterialsTranslated": "Materiais da turma"
+  },
+  {
+    "Language": "Portuguese (Portugal)",
+    "LocaleCode": "pt-PT",
+    "ClassMaterialsTranslated": "Materiais da Aula"
+  },
+
+  {
+    "Language": "Punjabi",
+    "LocaleCode": "pa-IN",
+    "ClassMaterialsTranslated": "ਕਲਾਸ ਸਮੱਗਰੀ"
+  },
+  {
+    "Language": "Romanian",
+    "LocaleCode": "ro-RO",
+    "ClassMaterialsTranslated": "Materiale de clasă"
+  },
+
+  {
+    "Language": "Russian",
+    "LocaleCode": "ru-RU",
+    "ClassMaterialsTranslated": "Учебные материалы"
+  },
+  {
+    "Language": "Russian",
+    "LocaleCode": "ru-RU",
+    "ClassMaterialsTranslated": "Материалы класса"
+  },
+
+  {
+    "Language": "Serbian (Cyrillic)",
+    "LocaleCode": "sr-Cyrl-RS",
+    "ClassMaterialsTranslated": "Материјали за разред"
+  },
+  {
+    "Language": "Serbian (Latin)",
+    "LocaleCode": "sr-Latn-RS",
+    "ClassMaterialsTranslated": "Materijali za razred"
+  },
+  {
+    "Language": "Slovak",
+    "LocaleCode": "sk-SK",
+    "ClassMaterialsTranslated": "Materiály triedy"
+  },
+  {
+    "Language": "Slovenian",
+    "LocaleCode": "sl-SI",
+    "ClassMaterialsTranslated": "Gradiva za razred"
+  },
+
+  {
+    "Language": "Spanish (Spain)",
+    "LocaleCode": "es-ES",
+    "ClassMaterialsTranslated": "Material de clase"
+  },
+  {
+    "Language": "Spanish (Spain)",
+    "LocaleCode": "es-ES",
+    "ClassMaterialsTranslated": "Materiales de clase"
+  },
+  {
+    "Language": "Spanish (Mexico)",
+    "LocaleCode": "es-MX",
+    "ClassMaterialsTranslated": "Material de clase"
+  },
+  {
+    "Language": "Spanish (Latin America)",
+    "LocaleCode": "es-419",
+    "ClassMaterialsTranslated": "Material de clase"
+  },
+
+  {
+    "Language": "Swedish",
+    "LocaleCode": "sv-SE",
+    "ClassMaterialsTranslated": "Klassmaterial"
+  },
+  {
+    "Language": "Swedish",
+    "LocaleCode": "sv-SE",
+    "ClassMaterialsTranslated": "Kursmaterial"
+  },
+
+  {
+    "Language": "Tamil",
+    "LocaleCode": "ta-IN",
+    "ClassMaterialsTranslated": "வகுப்புப் பொருட்கள்"
+  },
+  {
+    "Language": "Telugu",
+    "LocaleCode": "te-IN",
+    "ClassMaterialsTranslated": "తరగతి సామాగ్రి"
+  },
+
+  {
+    "Language": "Thai",
+    "LocaleCode": "th-TH",
+    "ClassMaterialsTranslated": "เอกสารประกอบการเรียน"
+  },
+  {
+    "Language": "Thai",
+    "LocaleCode": "th-TH",
+    "ClassMaterialsTranslated": "สื่อการเรียน"
+  },
+
+  {
+    "Language": "Turkish",
+    "LocaleCode": "tr-TR",
+    "ClassMaterialsTranslated": "Sınıf Materyalleri"
+  },
+  {
+    "Language": "Ukrainian",
+    "LocaleCode": "uk-UA",
+    "ClassMaterialsTranslated": "Матеріали класу"
+  },
+  {
+    "Language": "Urdu",
+    "LocaleCode": "ur-PK",
+    "ClassMaterialsTranslated": "جماعت کا مواد"
+  },
+  {
+    "Language": "Vietnamese",
+    "LocaleCode": "vi-VN",
+    "ClassMaterialsTranslated": "Tài liệu lớp học"
+  },
+  {
+    "Language": "Welsh",
+    "LocaleCode": "cy-GB",
+    "ClassMaterialsTranslated": "Deunyddiau Dosbarth"
+  },
+  {
+    "Language": "Unknown",
+    "LocaleCode": "un-un1",
+    "ClassMaterialsTranslated": "Course Materials"
+  }
+]

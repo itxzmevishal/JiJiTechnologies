@@ -1,0 +1,316 @@
+﻿[
+  {
+    "Category": "General",
+    "ReportInfo": [
+      {
+        "ReportName": "All Object Changes",
+        "Scopes": [ ],
+        "Columns": [
+          "ChangedTime",
+          "ObjectName",
+          "UserName",
+          "DomainController",
+          "Description"
+        ],
+        "SortOrder": "asc",
+        "SortColumn": "",
+        "GroupColumn": "",
+        "PageIndex": {
+          "PageIndex": 1,
+          "TableIndex": 1,
+          "NoofRowsToFetch": 0,
+          "LastRecordId": ""
+        },
+        "NoOfRows": 50,
+        "Filters": [ ]
+      },
+      {
+        "ReportName": "User Account Changes",
+        "Scopes": [ ],
+        "Columns": [
+          "ChangedTime",
+          "ObjectName",
+          "UserName",
+          "DomainController",
+          "Description"
+        ],
+        "SortOrder": "asc",
+        "SortColumn": "",
+        "GroupColumn": "",
+        "PageIndex": {
+          "PageIndex": 1,
+          "TableIndex": 1,
+          "NoofRowsToFetch": 0,
+          "LastRecordId": ""
+        },
+        "NoOfRows": 50,
+        "Filters": [
+          {
+            "field": "ObjectType",
+            "condition": 1,
+            "value": "user"
+          }
+        ]
+      },
+      {
+        "ReportName": "Computer Account Changes",
+        "Scopes": [ ],
+        "Columns": [
+          "ChangedTime",
+          "ObjectName",
+          "UserName",
+          "DomainController",
+          "Description"
+        ],
+        "SortOrder": "asc",
+        "SortColumn": "",
+        "GroupColumn": "",
+        "PageIndex": {
+          "PageIndex": 1,
+          "TableIndex": 1,
+          "NoofRowsToFetch": 0,
+          "LastRecordId": ""
+        },
+        "NoOfRows": 50,
+        "Filters": [
+          {
+            "field": "ObjectType",
+            "condition": 1,
+            "value": "computer"
+          }
+        ]
+      },
+      {
+        "ReportName": "Group Changes",
+        "Scopes": [ ],
+        "Columns": [
+          "ChangedTime",
+          "ObjectName",
+          "UserName",
+          "DomainController",
+          "Description"
+        ],
+        "SortOrder": "asc",
+        "SortColumn": "",
+        "GroupColumn": "",
+        "PageIndex": {
+          "PageIndex": 1,
+          "TableIndex": 1,
+          "NoofRowsToFetch": 0,
+          "LastRecordId": ""
+        },
+        "NoOfRows": 50,
+        "Filters": [
+          {
+            "field": "ObjectType",
+            "condition": 1,
+            "value": "group"
+          }
+        ]
+      },
+      {
+        "ReportName": "GPO Changes",
+        "Scopes": [ ],
+        "Columns": [
+          "ChangedTime",
+          "ObjectName",
+          "UserName",
+          "DomainController",
+          "Description"
+        ],
+        "SortOrder": "asc",
+        "SortColumn": "",
+        "GroupColumn": "",
+        "PageIndex": {
+          "PageIndex": 1,
+          "TableIndex": 1,
+          "NoofRowsToFetch": 0,
+          "LastRecordId": ""
+        },
+        "NoOfRows": 50,
+        "Filters": [
+          {
+            "field": "ObjectType",
+            "condition": 1,
+            "value": "grouppolicycontainer"
+          }
+        ]
+      },
+      {
+        "ReportName": "All Object Security Changes",
+        "Scopes": [ ],
+        "Columns": [
+          "ChangedTime",
+          "ObjectName",
+          "UserName",
+          "DomainController",
+          "Description"
+        ],
+        "SortOrder": "asc",
+        "SortColumn": "",
+        "GroupColumn": "",
+        "PageIndex": {
+          "PageIndex": 1,
+          "TableIndex": 1,
+          "NoofRowsToFetch": 0,
+          "LastRecordId": ""
+        },
+        "NoOfRows": 50,
+        "Filters": [
+          {
+            "field": "PropertyName",
+            "condition": 1,
+            "value": "ntsecuritydescriptor"
+          }
+        ]
+      },
+      {
+        "ReportName": "Object Changes by User",
+        "Scopes": [ ],
+        "Columns": [
+          "ChangedTime",
+          "ObjectName",
+          "UserName",
+          "DomainController",
+          "Description"
+        ],
+        "SortOrder": "asc",
+        "SortColumn": "",
+        "GroupColumn": "",
+        "PageIndex": {
+          "PageIndex": 1,
+          "TableIndex": 1,
+          "NoofRowsToFetch": 0,
+          "LastRecordId": ""
+        },
+        "NoOfRows": 50,
+        "Filters": [
+          {
+            "field": "UserName",
+            "condition": 1,
+            "value": ""
+          }
+        ]
+      },
+      {
+        "ReportName": "Changes made on specific user",
+        "Scopes": [ ],
+        "Columns": [
+          "ChangedTime",
+          "ObjectName",
+          "UserName",
+          "DomainController",
+          "Description"
+        ],
+        "SortOrder": "asc",
+        "SortColumn": "",
+        "GroupColumn": "",
+        "PageIndex": {
+          "PageIndex": 1,
+          "TableIndex": 1,
+          "NoofRowsToFetch": 0,
+          "LastRecordId": ""
+        },
+        "NoOfRows": 50,
+        "Filters": [
+          {
+            "field": "ObjectType",
+            "condition": 1,
+            "value": "user"
+          },
+          {
+            "field": "ObjectName",
+            "condition": 1,
+            "value": ""
+          }
+        ]
+      },
+      {
+        "ReportName": "Changes made on specific object",
+        "Scopes": [ ],
+        "Columns": [
+          "ChangedTime",
+          "ObjectName",
+          "UserName",
+          "DomainController",
+          "Description"
+        ],
+        "SortOrder": "asc",
+        "SortColumn": "",
+        "GroupColumn": "",
+        "PageIndex": {
+          "PageIndex": 1,
+          "TableIndex": 1,
+          "NoofRowsToFetch": 0,
+          "LastRecordId": ""
+        },
+        "NoOfRows": 50,
+        "Filters": [
+          {
+            "field": "ObjectName",
+            "condition": 1,
+            "value": ""
+          }
+        ]
+      },
+      {
+        "ReportName": "Changes based on Action",
+        "Scopes": [ ],
+        "Columns": [
+          "ChangedTime",
+          "ObjectName",
+          "UserName",
+          "DomainController",
+          "Description"
+        ],
+        "SortOrder": "asc",
+        "SortColumn": "",
+        "GroupColumn": "",
+        "PageIndex": {
+          "PageIndex": 1,
+          "TableIndex": 1,
+          "NoofRowsToFetch": 0,
+          "LastRecordId": ""
+        },
+        "NoOfRows": 50,
+        "Filters": [
+          {
+            "field": "ChangedType",
+            "condition": 1,
+            "value": [
+              "MembersAdded"
+            ]
+          }
+        ]
+      },
+      {
+        "ReportName": "Changes based on Object Type",
+        "Scopes": [ ],
+        "Columns": [
+          "ChangedTime",
+          "ObjectName",
+          "UserName",
+          "DomainController",
+          "Description"
+        ],
+        "SortOrder": "asc",
+        "SortColumn": "",
+        "GroupColumn": "",
+        "PageIndex": {
+          "PageIndex": 1,
+          "TableIndex": 1,
+          "NoofRowsToFetch": 0,
+          "LastRecordId": ""
+        },
+        "NoOfRows": 50,
+        "Filters": [
+          {
+            "field": "ObjectType",
+            "condition": 1,
+            "value": ""
+          }
+        ]
+      }
+    ]
+  }
+]

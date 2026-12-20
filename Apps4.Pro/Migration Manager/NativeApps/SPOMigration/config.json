@@ -1,0 +1,22 @@
+{
+  "ThreadCount": 5,
+  "FileChunckSize" : 5,
+  "IsAzureMigrationEnabled": false,
+  "AzureBlobConnectionString": "DefaultEndpointsProtocol=https;AccountName=csomtest;AccountKey=tjmp20jXlX7F0fFTu0aBL1b0sbNobH0t2mHQzVI73+i5wEAYN/0tNqIsd88OEG0W7jvxGR/QunjteIgrncl3UA==;EndpointSuffix=core.windows.net",
+  "AzureQueueName": "spjobqueue",
+  "AzureSourceContainer": "SpSourceFile",
+  "AzureManifestContainer": "SpManifest",
+  "FileSize": 10,
+  //"LargeFileSize": 100,
+  "ThreadSleepTimeInSeconds": 15,
+  "ThreadTimeCheckInSeconds": 5,
+  "ThreadApiCount": 100,
+  "ThrottlingWaitTime": 180,
+  "SiteGroupsAutoMapping": true,
+  "MigrateGlobalTermGroups": false,
+  "MigrateSiteStorageQuota": false,
+  "ServiceHost": "http://localhost:5056",
+  "NumberOfItemsPerQuery": 2000,
+  "MigrateMembership": true,
+  "RemigratePermission": false
+}

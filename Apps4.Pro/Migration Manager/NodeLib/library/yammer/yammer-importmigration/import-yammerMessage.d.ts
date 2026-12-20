@@ -1,0 +1,68 @@
+import { SQLDBManager } from '../../database-manager';
+import { GraphTokenService } from '../../graph-token';
+import { TMSettings } from '../../tm.settings';
+import { YammerApi } from '../yammer-api';
+import { NetworkInfo, YammerGroupSetting, YammerJobSettings } from '../yammer-util';
+import { AppState } from '../../appstate';
+import { YammerCommon } from '../yammer-common';
+import { GraphApi } from '../../graph-api';
+import { VivaGRaphApi } from '../viva-graphApi';
+export declare class ImportYammerMessages {
+    private yammerApiService;
+    private graphTokenService;
+    private appState;
+    endDate: string;
+    startDate: string;
+    retryCount: number;
+    SourceTokenName: string;
+    TargetTokenName: string;
+    tmSettings: TMSettings;
+    sqlDBManager: SQLDBManager;
+    ymrJobPath: any;
+    graphApi: GraphApi;
+    yammerCommon: YammerCommon;
+    vivaApiService: VivaGRaphApi;
+    constructor(yammerApiService: YammerApi, graphTokenService: GraphTokenService, appState: AppState);
+    private getSourceMessageIdCandidates;
+    private attachImportLink;
+    private getFileTargetFromDB;
+    private getSourceFileUrlFromExport;
+    private resolveImportAttachmentUrl;
+    private markBestReplyAsUserToken;
+    private getBestReplyMarkerSourceUserId;
+    private isImportBestReplyMessage;
+    private getMigratedMessageRows;
+    updateClosedConversations(groupSetting: any, migrationResult: any, prgMsg: any, parentMessage: any): Promise<void>;
+    migratemessageVersion(networkInfo: NetworkInfo, groupSetting: YammerGroupSetting, messageVersion: any, TopicsForThreads: any, migrationResult: any, lastMigratedTime?: any): Promise<any>;
+    migrateMessageLikes(networkInfo: any, groupSetting: any, filteredMsg: any, migrationResult: any, msg: any, msgRslt?: any): Promise<void>;
+    postMessage(group_id: any, body: any, created_at: any, created_by: any, TopicsForThisThread: any, uploadedFiles: any, replied_to_id: any, mentionedUserIds: any, og_gif_urls: any, networkInfo: any, userToken: any): Promise<any>;
+    postMessageAsAnnouncement(group_id: any, body: any, created_at: any, created_by: any, TopicsForThisThread: any, title: any, uploadedFiles: any, replied_to_id: any, mentionedUserIds: any, og_gif_urls: any, networkInfo: any, usertoken: any): Promise<any>;
+    postMessageAsQuestion(group_id: any, body: any, created_at: any, created_by: any, TopicsForThisThread: any, uploadedFiles: any, replied_to_id: any, mentionedUserIds: any, og_gif_urls: any, networkInfo: any, usertoken: any, title?: any): Promise<any>;
+    postMessageAsPoll(group_id: any, body: any, created_at: any, created_by: any, TopicsForThisThread: any, options: any, mentionedUserIds: any, networkInfo: any, usertoken: any): Promise<any>;
+    postMessageAsPraise(group_id: any, body: any, created_at: any, created_by: any, TopicsForThisThread: any, praised_user_ids: any, icon: any, uploadedFiles: any, replied_to_id: any, og_gif_urls: any, networkInfo: any, usertoken: any): Promise<any>;
+    resolveMessageAttachments1(attachmentString: any, migrationResult: any, target_senderId: any, SourceGroupId?: any): Promise<{
+        og_urls: any[];
+        uploadedFiles: any[];
+        attachments: any[];
+        filesFailed: any[];
+        filesSourceUrl: any[];
+        messageValueGotFromApi: any;
+    }>;
+    getSourceFileDetails(networkInfo: any, attachmentId: any, SourceGroupId: any, migrationResult: any): Promise<void>;
+    resolveTags(messageBody: any, network_id: any, migrationResult: any): Promise<string[]>;
+    atMentionUserIDs(message: any, messageValueGotFromApi: any, networkInfo: NetworkInfo, migrationResult: YammerJobSettings, mentionUserId?: string[]): Promise<Record<string, {
+        id: string;
+        name: string;
+    }>>;
+    removeAtMentionedUserIDsFromBody(userIds: Record<string, {
+        name: string;
+    }>, body: any, message?: any): Promise<string>;
+    escapeRegExp(string: any): any;
+    resolvePraise(message: any, reply_to_id: any, body: any, TopicsForThisThread: any, resolvedAttachments: any, group_id: any, isExternalUser: any, networkInfo: NetworkInfo, migrationResult: YammerJobSettings, usertoken: any, messageMapping?: any): Promise<any>;
+    resolvePollOptions(message: any, body: any, TopicsForThisThread: any, resolvedAttachments: any, group_id: any, isExternalUser: any, networkInfo: any, migrationResult: any, usertoken: any): Promise<any>;
+    resolveFilesSelectedFromSharepoint(attachment: any): Promise<any>;
+    getSiteRootUrl(): Promise<void>;
+    GetExternalUserByUserId(userId: any, networkInfo: NetworkInfo): Promise<any>;
+    commonServerRelativeUrl(spUrl: any, type?: string): Promise<any>;
+    getTargetNwUser(userId: any, networkInfo: NetworkInfo, migrationResult: any, userMail: any): Promise<any>;
+}

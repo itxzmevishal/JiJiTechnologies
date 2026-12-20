@@ -1,0 +1,34 @@
+import { MigrateOnedrive } from "../migration/migrate-onedrive.service";
+import { GraphApi } from "../graph-api";
+import { AppState } from "../appstate";
+import { MigrateUserOneNoteFile } from "../migration/migrate-onenotefile.service";
+import { MigratorService } from "../migrator-service";
+import { TMSettings } from '../tm.settings';
+import { SQLDBManager } from "../database-manager";
+import { MigrateWhiteBoard } from "../migration/migrate-whiteboards-service";
+export declare class RemigrateOneDrive {
+    private migrationGraphApi;
+    private appState;
+    private migrationService;
+    reMigrationResult: any;
+    OnedriveService: MigrateOnedrive;
+    migrateDriveOneNoteFile: MigrateUserOneNoteFile;
+    migrateWhiteBoard: MigrateWhiteBoard;
+    tmSettings: TMSettings;
+    actionMsg: string;
+    private SourceOneNoteTokenName;
+    private TargetOneNoteTokenName;
+    SQLDBManager: SQLDBManager;
+    constructor(migrationGraphApi: GraphApi, appState: AppState, migrationService: MigratorService);
+    retryOneDriveFile(reMigrationResult: any): Promise<any>;
+    retryDriveOneNoteFile(OnedriveSetting: any, migrationresult: any): Promise<void>;
+    restartOneDrive(): Promise<void>;
+    reStartDriveOneNoteFiles(isDriveOneNoteStop: any): Promise<void>;
+    private isModified;
+    rerunOneDrive(): Promise<void>;
+    rerunDriveOneNoteFile(os: any): Promise<void>;
+    rerunDriveOneNoteFileSection(actionRst: any, srcsec: any, newnotebook: any, sourceNoteData: any, result: any, secMsg: any): Promise<void>;
+    rerunDriveOneNoteFilePage(actionRst: any, section: any, oRstSec: any, sourceNoteData: any, newnotebook: any, secMsg: any): Promise<void>;
+    updateStatus(progressMsg: any, results: any): Promise<void>;
+    retryWhiteBoardFile(OnedriveSetting: any, reMigrationResult: any): Promise<void>;
+}

@@ -1,0 +1,32 @@
+import { AppState } from "../../appstate";
+import { SQLDBManager } from "../../database-manager";
+import { GraphApi } from "../../graph-api";
+import { TMSettings } from "../../tm.settings";
+import { KeyedCollection } from "../../utils/KeyedCollection";
+export declare class ConversationUtil {
+    private migrationGraphApi;
+    private appState;
+    SQLDBManager: SQLDBManager;
+    tmSettings: TMSettings;
+    private SourceTokenName;
+    private TargetTokenName;
+    private TargetPCTokenName;
+    private TargetTeamsTokenName;
+    private o365Users;
+    htmlContent: string;
+    isLargeMsg: boolean;
+    constructor(migrationGraphApi: GraphApi, appState: AppState);
+    updateDataInDB(tableName: any, values: any, action?: string): Promise<void>;
+    updateMessageDataInDB(tableName: any, values: any, action?: string): Promise<void>;
+    updateStatus(message: any, result: any): Promise<void>;
+    GetUserName(userId: any): Promise<any>;
+    msgReactions(msg: any): Promise<KeyedCollection<string[]>>;
+    getMessageReaction(reactionType: any): Promise<any>;
+    getDeepLink(content: any, actionMsg: any, data: any): Promise<any>;
+    parseRecurrenceAsReadableDate(jsonDate: any, recurrence: any): any;
+    parseAsReadableDate(jsonDate: any, action?: any): any;
+    getTenant(html?: any): any;
+    getBase64FromBlob(response: any): Promise<any>;
+    downloadAndUploadImage(filePath: any, fileName: any, id: any, actionMsg: any, data: any): Promise<any>;
+    _sleep(ms: number): Promise<unknown>;
+}

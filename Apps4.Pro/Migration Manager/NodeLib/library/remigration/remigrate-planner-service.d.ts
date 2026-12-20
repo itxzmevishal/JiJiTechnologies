@@ -1,0 +1,33 @@
+import { AppState } from "..";
+import { GraphApi } from "../graph-api";
+import { MigratePlanner } from "../planner-migration/migrate-planner.service";
+import { TMSettings } from "../tm.settings";
+import { SQLDBManager } from "../database-manager";
+export declare class RemigratePlanner {
+    private graphApi;
+    private appState;
+    plannerService: MigratePlanner;
+    reMigrationResult: any;
+    private SourceTokenName;
+    private TargetTokenName;
+    private SourceTeamsTokenName;
+    private TargetTeamsTokenName;
+    private ChannelTabs;
+    private ChannelsInfo;
+    tmSettings: TMSettings;
+    SQLDBManager: SQLDBManager;
+    constructor(graphApi: GraphApi, appState: AppState);
+    reStartPlannerTab(teamSetting: any, channelActionRst: any, srcChannel: any, trgtChannel: any, actionMsg: string, reMigrationResult: any, isReRun?: boolean): Promise<void>;
+    retryTasks(plannerResult: any, teamSetting: any, tmsg?: any): Promise<void>;
+    retryPlannerTabConfig(actionResult: any, ts: any): Promise<void>;
+    retryPlannerTab(actionResult: any, teamSetting: any, migrationResult: any, actionMsg: any): Promise<void>;
+    getAllTabs(teamId: any, channelId: any, tokenName: any): Promise<any[]>;
+    retryPlannersTab(teamSetting: any, actionResult: any, actionMsg: any, reMigrationResult: any): Promise<void>;
+    getChannelInfo(teamId: any, channelId: any, tokenName: any): Promise<any>;
+    retryTaskDetails(plannerResult: any, retryStatusdata: any, code: any, tmsg?: any, teamSetting?: any): Promise<void>;
+    getAttachmentOrCommentsFormat(teamSetting: any, planId: any, type: any): string;
+    retryComments(plannerResult: any, actionResult: any, retryStatusdata: any, msg: any, teamSetting: any): Promise<void>;
+    getTeamsChannels(teamId: any, tokenName: any): Promise<any[]>;
+    retryAssignee(actionResult: any): Promise<void>;
+    resolveUserNotFound(actionResult: any): Promise<any[]>;
+}

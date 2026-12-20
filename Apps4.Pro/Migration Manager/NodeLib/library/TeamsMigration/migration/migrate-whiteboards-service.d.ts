@@ -1,0 +1,42 @@
+import { GraphApi } from "../../graph-api";
+import { TMSettings } from "../../tm.settings";
+import { AppState } from '../../appstate';
+export declare class MigrateWhiteBoard {
+    private migrationGraphApi;
+    private appState;
+    filesResult: any[];
+    count: number;
+    t_count: number;
+    actionMsg: string;
+    jobCreateTime: any;
+    SourceOneDriveToken: string;
+    TargetOneDriveToken: string;
+    tmSettings: TMSettings;
+    constructor(migrationGraphApi: GraphApi, appState: AppState);
+    MigrateWhiteboard(ods: any, migrationResult: any, actionMsg?: any): Promise<any>;
+    MigrateWhiteboardfile(ods: any, migrationResult: any, input?: any, actionMsg?: any): Promise<void>;
+    down_uplFile(ods: any, srcFile: any, fmsg: any, filePath: any, migrationResult: any): Promise<void>;
+    addPermission(ods: any, srcfile: any, uploObj: any, migrationResult: any, fmsg: any): Promise<void>;
+    addFilePermission(ods: any, uploObj: any, perm: any, trgtPerm: any, value: any, migrationResult: any): Promise<void>;
+    uploadOneDriveFile(trgtMail: any, filePath: any, blob_data: any, fmsg?: any): Promise<any>;
+    uploadOneDriveSmallFile(uploadSession: any, filePath: any, blob_data: any, fmsg: any): Promise<any>;
+    uploadOneDriveLargeFile(uploadSession: any, filePath: any, blob_data: any, fmsg: any): Promise<any>;
+    deletelocalFile(filePath: any): Promise<void>;
+    updateResultinDB(jobType: any, tableName: any, result: any, action: any): Promise<void>;
+    private isFileModified;
+    migrateWhiteBoardandAddTab(allTabs: any, ts: any, srcChannel: any, newChannel: any, actionMsg: any): Promise<void>;
+    migrateWhiteBoardWithTab(whiteboard: any, response: any, newChannel: any, actionMsg: any): Promise<void>;
+    remigrateWhiteBoardTab(ts: any, actionResult: any, actionMsg: any): Promise<void>;
+    getSourceAndTargetUser(): Promise<{
+        SourceUserId: string;
+        SourceUserMail: string;
+        TargetUserId: string;
+        TargetUserMail: string;
+    }>;
+    addWhiteBoardTabInChannel(whiteboard: any, td: any, newChannel: any, obj: any, actionMsg: any): Promise<any>;
+    addTabPermission(response: any, newChannel: any, obj: any, actionMsg: any): Promise<void>;
+    updateDataInDB(tableName: any, values: any, action?: any): Promise<void>;
+    sendMessage(Obj: any, team: any, channel: any): Promise<any>;
+    reStarteWhiteBoardTab(teamSetting: any, channelActionRst: any, srcChannel: any, trgtChannel: any, actionMsg?: string): Promise<void>;
+    rerunWhiteboardTab(teamSetting: any, srcChannel: any, newChannel: any, actionMsg?: string): Promise<void>;
+}

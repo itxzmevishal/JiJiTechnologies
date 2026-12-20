@@ -1,0 +1,31 @@
+import { AppState } from '../../appstate';
+import { SQLDBManager } from '../../database-manager';
+import { GraphApi } from '../../graph-api';
+import { TMSettings } from '../../tm.settings';
+export declare class MigrateClassWorkModule {
+    private migrationGraphApi;
+    private appState;
+    tmSettings: TMSettings;
+    SQLDbmanager: SQLDBManager;
+    SourceAssignTokenName: string;
+    TargetAssignTokenName: string;
+    SourceGraphToken: string;
+    TargetGraphToken: string;
+    SourceOnenoteTokenName: string;
+    TargetOnenoteTokenName: string;
+    statuscode: string;
+    constructor(migrationGraphApi: GraphApi, appState: AppState);
+    migrateClassWorkModule(ts: any, actionMsg: any, isRerun?: any): Promise<void>;
+    migrateModule(srcmodule: any, ts: any, actionMsg: any): Promise<import("../..").ClassModuleActionResults>;
+    migrateModulePublish(result: any, actionMsg: any): Promise<void>;
+    migrateModulePin(result: any, actionMsg: any): Promise<void>;
+    migrateModuleResourcesandSetupFolder(result: any, actionMsg: any): Promise<void>;
+    migrateModuleResources(sResource: any, targetfolderUrl: any, result: any, actionMsg: any): Promise<void>;
+    getTargetFileCheck(url: any, targetfolderUrl: any, srcfileName: any, isCatch?: any): Promise<any>;
+    attachExternalOneNoteResource(res: any, weburl: any, pageId: any): Promise<any>;
+    uploadLargeFile(buffer: any, file: any, uploadUrl: any, msg: any): Promise<any>;
+    deletelocalFile(filePath: any): Promise<void>;
+    reStartClassModule(teamSetting: any, actionMsg: any): Promise<void>;
+    retryClassModule(teamSetting: any, actionResult: any, actionMsg: any, reMigrationResult: any): Promise<void>;
+    rerunClassModules(teamSetting: any, actionMsg: any): Promise<void>;
+}

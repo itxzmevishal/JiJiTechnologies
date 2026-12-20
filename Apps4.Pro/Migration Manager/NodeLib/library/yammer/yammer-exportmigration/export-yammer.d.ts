@@ -1,0 +1,54 @@
+import { AppState } from '../../';
+import { YammerApi } from '../yammer-api';
+import { NetworkInfo, YammerGroupSetting, YammerJobSettings } from '../../yammer/yammer-util';
+import { GraphTokenService } from '../../graph-token';
+import { TMSettings } from '../../tm.settings';
+import { SQLDBManager } from '../../database-manager';
+import { YammerCommon } from '../yammer-common';
+import { GraphApi } from '../../graph-api';
+export declare class ExportYammer {
+    private yammerApiService;
+    private graphTokenService;
+    private appState;
+    endDate: string;
+    startDate: string;
+    retryCount: number;
+    SourceTokenName: string;
+    TargetTokenName: string;
+    tmSettings: TMSettings;
+    sqlDBManager: SQLDBManager;
+    ymrJobPath: any;
+    currentUser: any;
+    GraphApi: GraphApi;
+    yammerCommon: YammerCommon;
+    constructor(yammerApiService: YammerApi, graphTokenService: GraphTokenService, appState: AppState);
+    migrateYammerNetworks(data: any): Promise<void>;
+    exportNetworkGroup(networkInfo: NetworkInfo, actionMsg: any): Promise<void>;
+    getNetworkGroupMembers(networkInfo: any, group: any, actionMsg: any): Promise<void>;
+    setNetworkDomains(): Promise<void>;
+    exportUserDataByModel(networkInfo: NetworkInfo, migrationResult: any, actionMsg: any): Promise<void>;
+    migrateBasedonUnit(networkInfo: NetworkInfo, migrationResult: YammerJobSettings, actionMsg: any, stDate?: any, rerunDate?: any): Promise<void>;
+    DateForExport(networkInfo: NetworkInfo, Type?: string, rerunDate?: any): Promise<{
+        startDate: any;
+        exportTime: any;
+        currentTime: any;
+        editDate: boolean;
+    }>;
+    exportBasedonUnit(startDate: any, exportTime: any, migrationResult: any, networkInfo: NetworkInfo, actionMsg: any, Type?: string): Promise<{
+        extractedPath: any;
+        enddate: any;
+    }>;
+    deleteOldData(dir?: any): Promise<void>;
+    exportMessageversions(networkInfo: NetworkInfo, migrationResult: YammerJobSettings, groupSettings: YammerGroupSetting[], lastMigratedTime?: any, actionMsg?: any): Promise<void>;
+    resolveLikesAndBestReply(networkInfo: any, groupSetting: any, migrationResult: any, actionMsg?: any): Promise<void>;
+    resolveTopicsBasedOnUnit(networkInfo: NetworkInfo, migrationResult: YammerJobSettings, actionMsg: any, stDate?: any, EndDate?: any, rerunDate?: any): Promise<void>;
+    getandPostTopics(networkInfo: any, topic: any, startDate: any, enddate: any, migrationResult: any, actionMsg: any): Promise<void>;
+    getSiteRootUrl(data?: any): Promise<void>;
+    ExportedDetailsJSON(path: any, dateTime: any, type?: string): Promise<void>;
+    ReadExportedDetailsJSON(path: any): Promise<any>;
+    readFileAsBuffer(file: any): Promise<Buffer<any>>;
+    s2ab(s: any): Promise<ArrayBuffer>;
+    arrayBufferToBufferCycle(ab: any): Promise<Buffer<any>>;
+    getFileSize(file: any): number;
+    ExportNetworkFiles(networkInfo: any, groupSetting: any, migrationResult: any, actionMsg: any): Promise<void>;
+}

@@ -1,0 +1,45 @@
+import { AppState } from '../../';
+import { YammerApi } from '../yammer-api';
+import { NetworkInfo, YammerGroupSetting, YammerJobSettings } from '../../yammer/yammer-util';
+import { GraphTokenService } from '../../graph-token';
+import { TMSettings } from '../../tm.settings';
+import { SQLDBManager } from '../../database-manager';
+import { GraphApi } from '../../graph-api';
+export declare class MigrateYammerMessage {
+    private yammerApiService;
+    private graphTokenService;
+    private appState;
+    SourceTokenName: string;
+    TargetTokenName: string;
+    tmSettings: TMSettings;
+    sqlDBManager: SQLDBManager;
+    GraphApi: GraphApi;
+    yammerCommon: any;
+    constructor(yammerApiService: YammerApi, graphTokenService: GraphTokenService, appState: AppState);
+    migratemessageVersion(networkInfo: NetworkInfo, groupSetting: YammerGroupSetting, messageVersion: any, TopicsForThreads: any, migrationResult: any, lastMigratedTime?: any): Promise<any>;
+    postMessageBasedOnType(group_id: any, message: any, TopicsForThisThread: any, reply_to_id: any, networkInfo: NetworkInfo, migrationResult: YammerJobSettings): Promise<any>;
+    updateMessageBasedOnType(messageMapping: any, message: any, migrationResult: any, networkInfo: NetworkInfo): Promise<void>;
+    resolveMessageAttachments(attachmentString: any, NetworkInfo: NetworkInfo, migrationResult: any, SourceGroupId?: any, sourceFileDetails?: any): Promise<{
+        og_urls: any[];
+        uploadedFiles: any[];
+        messageValueGotFromApi: any;
+    }>;
+    resolveTags(messageBody: any, network_id: any, migrationResult: any): Promise<string[]>;
+    atMentionUserIDs(message: any, messageValueGotFromApi: any, networkInfo: NetworkInfo, migrationResult: YammerJobSettings, mentionUserId?: any): Promise<any[]>;
+    removeAtMentionedUserIDsFromBody(userIds: any, body: any): Promise<any>;
+    postMessageAsQuestion(group_id: any, body: any, created_at: any, created_by: any, TopicsForThisThread: any, uploadedFiles: any, replied_to_id: any, mentionedUserIds: any, og_gif_urls: any, networkInfo: any, usertoken: any): Promise<any>;
+    postMessageAsPoll(group_id: any, body: any, created_at: any, created_by: any, TopicsForThisThread: any, options: any, mentionedUserIds: any, networkInfo: any, usertoken: any): Promise<any>;
+    postMessageAsPraise(group_id: any, body: any, created_at: any, created_by: any, TopicsForThisThread: any, praised_user_ids: any, icon: any, uploadedFiles: any, replied_to_id: any, og_gif_urls: any, networkInfo: any, usertoken: any): Promise<any>;
+    postMessageAsAnnouncement(group_id: any, body: any, created_at: any, created_by: any, TopicsForThisThread: any, title: any, uploadedFiles: any, replied_to_id: any, mentionedUserIds: any, og_gif_urls: any, networkInfo: any, usertoken: any): Promise<any>;
+    resolvePollOptions(message: any, body: any, TopicsForThisThread: any, resolvedAttachments: any, group_id: any, isExternalUser: any, networkInfo: any, migrationResult: any, usertoken: any, mentionedUserId?: any): Promise<any>;
+    resolvePraise(message: any, reply_to_id: any, body: any, TopicsForThisThread: any, resolvedAttachments: any, group_id: any, isExternalUser: any, networkInfo: NetworkInfo, migrationResult: YammerJobSettings, usertoken: any, messageMapping?: any): Promise<any>;
+    postMessage(group_id: any, body: any, created_at: any, created_by: any, TopicsForThisThread: any, uploadedFiles: any, replied_to_id: any, mentionedUserIds: any, og_gif_urls: any, networkInfo: any, userToken: any): Promise<any>;
+    getSourceFileDetails(SourceTokenName: any, networkInfo: any, attachmentId: any, SourceGroupId: any, migrationResult: any): Promise<void>;
+    GetExternalUserByUserId(userId: any, networkInfo: NetworkInfo): Promise<any>;
+    getTargetNwUser(userId: any, networkInfo: NetworkInfo, migrationResult: any, userMail: any): Promise<any>;
+    resolveFilesSelectedFromSharepoint(attachment: any): Promise<any>;
+    getSiteRootUrl(): Promise<void>;
+    commonServerRelativeUrl(spUrl: any, type?: string): Promise<any>;
+    migrateMessageLikes(networkInfo: any, groupSetting: any, filteredMsg: any, migrationResult: any, msg: any, msgRslt?: any): Promise<void>;
+    likeMessagewithUsertoken(networkInfo: any, userMapping: any, messageMapping: any, migrationResult: any): Promise<void>;
+}

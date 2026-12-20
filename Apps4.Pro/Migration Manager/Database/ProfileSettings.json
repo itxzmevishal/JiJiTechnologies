@@ -1,0 +1,1 @@
+{"ApplicationProfileDetails":[{"Id":"0","Name":"Default","Key":0,"IsDefault":true,"IsSelected":true,"SourceConnector":"","TargetConnector":"","SourceTenantId":"","TargetTenantId":"","CreatedTime":"0001-01-01T00:00:00"},{"Id":"1","Name":"G2C","Key":1,"IsDefault":false,"IsSelected":false,"CreatedTime":"2026-09-30T04:29:49.412Z"}]}

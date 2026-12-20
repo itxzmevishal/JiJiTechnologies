@@ -1,0 +1,34 @@
+import { AppState } from '../../appstate';
+import { SQLDBManager } from '../../database-manager';
+import { GraphApi } from '../../graph-api';
+import { TMSettings } from '../../tm.settings';
+export declare class MigrateEductionTeamOneNote {
+    private migrationGraphApi;
+    private appState;
+    sourceTeam: any;
+    sourceChannel: any;
+    targetTeam: any;
+    targetChannel: any;
+    sourceOnenote: any;
+    trgtOnenotes: any[];
+    srcOnenotes: any[];
+    actionMsg: string;
+    statuscode: any;
+    sourceSiteId: any;
+    targetSiteId: any;
+    SourceTokenName: string;
+    TargetTokenName: string;
+    SourceGraphToken: string;
+    TargetGraphToken: string;
+    migrationResult: any;
+    tmSettings: TMSettings;
+    SQLDbmanager: SQLDBManager;
+    constructor(migrationGraphApi: GraphApi, appState: AppState);
+    MigrateOneNote(data: any): Promise<void>;
+    CopyOneNoteFile(srcNote: any, ts: any, msg: any): Promise<void>;
+    getOneNoteFolderPath(ts: any, data: any, msg: any): Promise<void>;
+    migrateOneNoteFile(ts: any, migrationResult: any, msg: any): Promise<void>;
+    getSiteInfoAndTeamOneNotes(ts: any, token: any, srcRootSiteName: any): Promise<any>;
+    getSiteId(team: any, token: any, TaskId: any): Promise<any>;
+    RetrymigrateOneNoteFile(teamSetting: any, actionResult: any, actionMsg: any, reMigrationResult: any): Promise<void>;
+}

@@ -1,0 +1,27 @@
+{
+  "ServiceName": "Apps4.Pro Migration Manager",
+  "ServiceExe": "JiJiCoreSvc.exe",
+  "ServiceExePath": "",
+  "ServiceDescription": "This service helps to migrate Teams, Channels, Private Channels, Chats, Planner, OneNote, Wiki, Stream and OneDrive from one Office365 tenant to another."
+} 
+
+//{
+//  "ServiceName": "Apps4.Pro Migration Manager Helper",
+//  "ServiceExe": "JiJiCoreSvc.exe",
+//  "ServiceExePath": "",
+//  "ServiceDescription": "This service helps Apps4.Pro Migration Manager 1to1 Chat Migration"
+//}
+
+//{
+//  "ServiceName": "Apps4.Pro Planner Sync",
+//  "ServiceExe": "JiJiCoreSvc.exe",
+//  "ServiceExePath": "",
+//  "ServiceDescription": "This service enables Apps4.Pro Planner Sync users to sync plans to Power BI and OneDrive"
+//}
+
+//{
+//  "ServiceName": "Apps4.Pro Test App",
+//  "ServiceExe": "TestAppService.exe",
+//  "ServiceExePath": "",
+//  "ServiceDescription": "This is a Test App Service"
+//}

@@ -1,0 +1,105 @@
+import { AppState } from "./appstate";
+import { migratedVideoSettings, CommonSettings, YammerSettings, migratedVideosObj, AzureTableStorageSettings, AzureAppSettings } from "./models/model";
+import { SQLDBManager } from "./database-manager";
+import { GraphApi } from "./graph-api";
+import { YammerApi } from "./yammer/yammer-api";
+export declare class TMSettings {
+    private appState;
+    dbManager: SQLDBManager;
+    graphApi: GraphApi;
+    yammerAPI: YammerApi;
+    constructor(appState: AppState);
+    GetOtherSettings(key: any): Promise<any>;
+    getCustomSettings(key: any): Promise<any>;
+    getTmSettings(key: any): Promise<any>;
+    getTaskTriggerHistory(): Promise<any[]>;
+    getStreamSettings(key: any): Promise<any>;
+    getSPSettings(key: any): Promise<any>;
+    getUsersMappingSettings(key: any): Promise<any>;
+    getPrivateChatCustomSettings(key: any): Promise<any>;
+    getDUJobSettings(key: any): Promise<any>;
+    getAppMappingSettings(key: any): Promise<any>;
+    getSettings(key: any): Promise<any>;
+    getStorageSettings(key?: any): Promise<any>;
+    GetAPISettings(key: any): Promise<any>;
+    getGraphSignin(key: any): Promise<any>;
+    getMappedUsers1(key: any): Promise<any>;
+    saveOtherSettings(data: any, key: any): Promise<any>;
+    setSettings(data: any, key: any): Promise<any>;
+    saveCustomSettings(data: any, key: any): Promise<any>;
+    saveAppMappingSettings(data: any, key: any): Promise<any>;
+    saveStreamSettings(data: any, key: any): Promise<any>;
+    saveYammerSettings(data: any, key: any): Promise<YammerSettings>;
+    saveEditDeltaYammerSettings(editYammerDeltaDate: any, JobId: any, IsUsersMappingEdit: any, IsEditYammerDeltaSync: any, editYammerDeltaDueDate: any): Promise<boolean>;
+    saveEditConversationSetting(includeConversation: any): Promise<boolean>;
+    saveteamSettings(data: any, key: any): Promise<any>;
+    getDataFromYammerGroupDB(data: any): Promise<any[]>;
+    saveSPSettings(data: any, key: any): Promise<any>;
+    saveUsersMappingSettings(data: any, key: any): Promise<any>;
+    savePrivateChatCustomSettings(data: any, key: any): Promise<any>;
+    saveDUJobSettings(data: any, key: any): Promise<any>;
+    saveStorageSettings(data: any, key: any): Promise<any>;
+    saveAPISettings(data: any, key: any): Promise<any>;
+    saveLoginInfo(data: any, key: any): Promise<any>;
+    setMappedUsers1(data: any, key: any): Promise<any>;
+    updateReportResult(newData: any, input: any, key: any, tableName: any, userId?: string): Promise<void>;
+    getYammerExportData(): Promise<any>;
+    SetYammerExportData(data: any): Promise<void>;
+    GetMigratedVideos(): Promise<migratedVideoSettings>;
+    setPreviousVideosData(): Promise<void>;
+    getMigratedStreamVideoInfo(): Promise<migratedVideosObj>;
+    setMigratedStreamVideoInfo(migratedVideos: any): Promise<void>;
+    SetMigratedVideos(migratedVideos: any): Promise<void>;
+    getMigrationRsltReport(JobId: any, JobType?: any): Promise<any>;
+    getReportResult(input: any, key: any, TableName: any): Promise<any>;
+    getMigrationJobsReport(): Promise<any[]>;
+    UpdateMigResult(result: any): Promise<void>;
+    getCommonSettingsFromDB(): Promise<CommonSettings>;
+    copyApps4ProSettings(type: any, data: any): void;
+    getPCJobReport(jobId: any): Promise<any[]>;
+    getYammerSettings(): Promise<YammerSettings>;
+    SetYammerSettings(YammerSettings: YammerSettings): Promise<YammerSettings>;
+    addPlanDetailsInDB(sourcePlanId: any, TargetPlanId: any, SourceGroupId: any, TargetGroupId: any): Promise<void>;
+    getMailboxUserAccount(key: any, account: any): Promise<any>;
+    getSharepointUserAccount(key: any, account: any): Promise<any>;
+    getYammerMappedUsers(key: any): Promise<any>;
+    setYammerMappedUsers(data: any, key: any): Promise<any>;
+    getYammerUserNetworkToken(key: any): Promise<any>;
+    setYammerUserNetworkToken(columns: any, values: any, key: any): Promise<any>;
+    getNotRequiredUsers(key: any): Promise<any>;
+    setNotRequiredUsers(data: any, key: any): Promise<any>;
+    getActionResult(tablename: any, keyValue: any): Promise<any>;
+    updateResultinDB(JobType: any, tableName: any, result: any, action: any): Promise<any>;
+    updateDataInDB(tableName: any, values: any, action?: any): Promise<void>;
+    updateDataInTeamDB(tableName: any, values: any, action: any): Promise<void>;
+    updateJobInDB(result: any): Promise<void>;
+    storeReportDataInNewDB(resourceName: any, data: any, userId: any): Promise<void>;
+    getUserDetail(tokenName: string): Promise<any>;
+    getPagingValue(tableName: any, chunklimit?: any, dbPath?: any): Promise<any[]>;
+    /**
+     * Fetch all records from a table in pages using ROWID windowing.
+     * @param tableName The table to fetch from
+     * @param dbName The database file
+     * @param pageSize Number of records per page (default 10000)
+     * @returns Array of all records
+     */
+    getAllRecordsPaged(tableName: any, dbName: any, pageSize?: number): Promise<any[]>;
+    getPagingValueResult(tableName: any, chunklimit?: any, dbPath?: any): Promise<any[]>;
+    GetTargetUserInfo(targetUserMail: string, TargetToken: string, TargetNetworkId?: string, isTargetInternal?: any): Promise<any>;
+    getActiveUser(yammerApiService: any, userMail: any, TargetToken: any, TargetNetworkId: any, isTargetInternal: any): Promise<any>;
+    compatibilityStoragesettings(settings: any): Promise<any>;
+    saveTeamsMigrationSettings(data: any, key: any): Promise<any>;
+    getTeamsMigrationSettings(key: any): Promise<any>;
+    getCutOverTargetSettings(): Promise<any[]>;
+    saveCutOverTargetSettings(data: any): Promise<void>;
+    getAzureAppSettings(): Promise<any[]>;
+    saveAzureAppSettings(data: AzureAppSettings): Promise<void>;
+    getCutOverSettings(): Promise<any[]>;
+    saveCutOverSettings(data: any): Promise<void>;
+    getAzureStorageSettings(): Promise<any>;
+    saveAzureStorageSettings(data: AzureTableStorageSettings): Promise<void>;
+    AddMigratedChatsInfotoADB(): Promise<void>;
+    groupUpdateInDB(requestId: any, networkId: any, groups: any): Promise<any[]>;
+    getYammerUser(tokenName: any): Promise<any>;
+    _sleep(ms: number): Promise<unknown>;
+}

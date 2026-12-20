@@ -1,0 +1,31 @@
+﻿# Database files
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Private application data
+Apps4.Pro/Migration Manager/MigrationManager_DB/
+Apps4.Pro/Migration Manager/AppData/PrivateChat/
+
+# Windows installation source files
+sources/
+
+# Node dependencies
+node_modules/
+
+# .NET build output
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+
+# Logs
+*.log
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example

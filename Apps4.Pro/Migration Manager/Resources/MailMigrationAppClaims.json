@@ -1,0 +1,30 @@
+{
+  "ActionClaims": [
+    {
+      "ActionName": "stopMigration",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/GroupMailMigration.dll\" \r\n $reportUtil = New-Object GroupMailMigration.PSRunSpace \r\n $outvalue=$reportUtil.stopMigration() \r\n"
+    },
+    {
+      "ActionName": "GetStatus",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/GroupMailMigration.dll\" \r\n $reportUtil = New-Object GroupMailMigration.PSRunSpace \r\n $outvalue=$reportUtil.GetStatus() \r\n"
+    },
+    {
+      "ActionName": "GroupMailMigration",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/GroupMailMigration.dll\" \r\n $reportUtil = New-Object GroupMailMigration.PSRunSpace \r\n $outvalue=$reportUtil.GroupMailMigration($input) \r\n"
+    }
+  ],
+  "Roles": {
+    "GlobalAdmin": "*",
+    "Admin": "GetAllScopes,Sync,GenerateReport,ExportReport,GetAllReports,SaveReport,DeleteReport,GetAllSchedule,RunSchedule,AddSchedule,UpdateSchedule,DeleteSchedule,EnableDisableSchedule,GetScheduleHistory,IsEmailSettingConfig,GetAuditSettings,GetLicenseInfo,RunOnceSchedule,GetAllAlerts,SaveAndGetUpdatedAlerts,DeleteAndGetUpdatedAlerts",
+    "User": "GetAllscopes,GenerateReport,GetAllReports,GetAllSchedule,GetScheduleHistory,IsEmailSettingConfig,GetAuditSettings,GetLicenseInfo,GetAllAlerts"
+  }
+}

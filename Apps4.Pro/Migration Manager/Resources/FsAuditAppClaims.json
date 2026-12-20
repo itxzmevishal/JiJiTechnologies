@@ -1,0 +1,167 @@
+﻿{
+  "ActionClaims": [
+    {
+      "ActionName": "GetAuthenticateAdUser",
+      "IsOpenCommand": true,
+      "IsAppendArgValue": false,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/FsAuditor.dll\" \r\n $global:outvalue=[FsAuditor.Common.AuthUtil]::AuthenticateUser($input) \r\n"
+    },
+    {
+      "ActionName": "GetAllScopes",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/FsAuditor.dll\" \r\n $reportUtil = New-Object FsAuditor.Powershell.CallerUtil \r\n $outvalue=$reportUtil.GetAllScopes() \r\n"
+    },
+    {
+      "ActionName": "GenerateReport",
+      "IsAppendArgValue": true,
+      "Type": "powerShell",
+      "Arguments": {
+        "DomainName": "Scopes[0].DisplayName"
+      },
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/FsAuditor.dll\" \r\n $reportUtil = New-Object FsAuditor.Powershell.CallerUtil \r\n $outvalue=$reportUtil.GenerateReport($input) \r\n"
+    },
+    {
+      "ActionName": "ExportReport",
+      "IsAppendArgValue": false,
+      "Type": "powerShell",
+      "Arguments": null,
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/FsAuditor.dll\" \r\n $reportUtil = New-Object FsAuditor.Powershell.CallerUtil \r\n $outvalue=$reportUtil.ExportReport($input) \r\n"
+    },
+    {
+      "ActionName": "Sync",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/FsAuditor.dll\" \r\n $reportUtil = New-Object FsAuditor.Powershell.CallerUtil \r\n $outvalue=$reportUtil.Sync($input) \r\n"
+    },
+    {
+      "ActionName": "GetAllReports",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/FsAuditor.dll\" \r\n $outvalue=[GingerEx.Utils.Settings.GeneralSettings]::get('FsAuditReports',[collections.generic.list[FsAuditor.common.report]]) \r\n"
+    },
+    {
+      "ActionName": "SaveReport",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/FsAuditor.dll\" \r\n $reportUtil = New-Object FsAuditor.Powershell.CallerUtil \r\n $outvalue=$reportUtil.SaveReport($input) \r\n"
+    },
+    {
+      "ActionName": "DeleteReport",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/FsAuditor.dll\" \r\n $reportUtil = New-Object FsAuditor.Powershell.CallerUtil \r\n $outvalue=$reportUtil.DeleteReport($input) \r\n"
+    },
+    {
+      "ActionName": "RunSchedule",
+      "IsAppendArgValue": false,
+      "Command": ""
+    },
+    {
+      "ActionName": "AddSchedule",
+      "IsAppendArgValue": false,
+      "Command": ""
+    },
+    {
+      "ActionName": "UpdateSchedule",
+      "IsAppendArgValue": false,
+      "Command": ""
+    },
+    {
+      "ActionName": "GetAllSchedule",
+      "IsAppendArgValue": false,
+      "Command": ""
+    },
+    {
+      "ActionName": "DeleteSchedule",
+      "IsAppendArgValue": false,
+      "Command": ""
+    },
+    {
+      "ActionName": "EnableDisableSchedule",
+      "IsAppendArgValue": false,
+      "Command": ""
+    },
+    {
+      "ActionName": "GetAllTaskDetails",
+      "IsAppendArgValue": false,
+      "Command": ""
+    },
+    {
+      "ActionName": "GetScheduleHistory",
+      "IsAppendArgValue": false,
+      "Command": ""
+    },
+    {
+      "ActionName": "IsEmailSettingConfig",
+      "IsAppendArgValue": false,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/FsAuditor.dll\" \r\n $retVal=[GingerEx.Utils.Settings.GeneralSettings]::Get('MailServerSettings') \r\n $outvalue = $true \r\n IF([string]::IsNullOrEmpty($retVal)) { $outvalue =  $false }"
+    },
+    {
+      "ActionName": "GetAuditSettings",
+      "IsAppendArgValue": false,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/FsAuditor.dll\" \r\n $reportUtil = New-Object FsAuditor.Powershell.CallerUtil \r\n $outvalue=$reportUtil.GetAuditSettings($input) \r\n"
+    },
+    {
+      "ActionName": "GetLicenseInfo",
+      "IsAppendArgValue": false,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/FsAuditor.dll\" \r\n $reportUtil = New-Object FsAuditor.Powershell.CallerUtil \r\n $outvalue=$reportUtil.GetLicenseInfo() \r\n"
+    },
+    {
+      "ActionName": "RunOnceSchedule",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/FsAuditor.dll\" \r\n $reportUtil = New-Object FsAuditor.Powershell.CallerUtil \r\n $outvalue=$reportUtil.RunOnceSchedule($input) \r\n"
+    },
+    {
+      "ActionName": "GetAllAlerts",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/FsAuditor.dll\" \r\n $outvalue=[GingerEx.Utils.Settings.GeneralSettings]::get('FsAuditAlertSettings',[collections.generic.list[GingerEx.Utils.Common.AlertSetting]]) \r\n"
+    },
+    {
+      "ActionName": "SaveAndGetUpdatedAlerts",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/FsAuditor.dll\" \r\n $reportUtil = New-Object FsAuditor.Powershell.CallerUtil \r\n $outvalue=$reportUtil.SaveAndGetUpdatedAlerts($input) \r\n"
+    },
+    {
+      "ActionName": "DeleteAndGetUpdatedAlerts",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/FsAuditor.dll\" \r\n $reportUtil = New-Object FsAuditor.Powershell.CallerUtil \r\n $outvalue=$reportUtil.DeleteAndGetUpdatedAlerts($input) \r\n"
+    },
+    {
+      "ActionName": "loadReports",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/FsAuditor.dll\" \r\n $reportUtil = New-Object FsAuditor.Powershell.CallerUtil \r\n $outvalue=$reportUtil.loadReports() \r\n"
+    },
+    {
+      "ActionName": "ApplyAuditSettings",
+      "IsAppendArgValue": false,
+      "Arguments": null,
+      "Type": "powerShell",
+      "Command": "Add-Type -Path \"[~EXECUTINGDIR]/FsAuditor.dll\" \r\n $reportUtil = New-Object FsAuditor.Powershell.CallerUtil \r\n $outvalue=$reportUtil.ApplyAuditSettings($input) \r\n"
+    }
+  ],
+  "Roles": {
+    "GlobalAdmin": "*",
+    "Admin": "GetAllScopes,Sync,GenerateReport,ExportReport,GetAllReports,SaveReport,DeleteReport,GetAllSchedule,RunSchedule,AddSchedule,UpdateSchedule,DeleteSchedule,EnableDisableSchedule,GetScheduleHistory,IsEmailSettingConfig,GetAuditSettings,GetLicenseInfo,RunOnceSchedule,GetAllAlerts,SaveAndGetUpdatedAlerts,DeleteAndGetUpdatedAlerts",
+    "User": "GetAllscopes,GenerateReport,GetAllReports,GetAllSchedule,GetScheduleHistory,IsEmailSettingConfig,GetAuditSettings,GetLicenseInfo,GetAllAlerts"
+  }
+}

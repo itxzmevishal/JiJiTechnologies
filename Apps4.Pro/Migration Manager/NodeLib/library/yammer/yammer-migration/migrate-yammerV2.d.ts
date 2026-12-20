@@ -1,0 +1,31 @@
+import { AppState } from '../../';
+import { YammerApi } from '../yammer-api';
+import { NetworkInfo, YammerGroupSetting, YammerJobSettings } from '../../yammer/yammer-util';
+import { GraphTokenService } from '../../graph-token';
+import { TMSettings } from '../../tm.settings';
+import { SQLDBManager } from '../../database-manager';
+import { YammerCommon } from '../yammer-common';
+import { GraphApi } from '../../graph-api';
+export declare class MigrateYammerV2 {
+    private yammerApiService;
+    private graphTokenService;
+    private appState;
+    SourceTokenName: string;
+    TargetTokenName: string;
+    retryCount: number;
+    tmSettings: TMSettings;
+    sqlDBManager: SQLDBManager;
+    graphApi: GraphApi;
+    ymrJobPath: any;
+    yammerCommon: YammerCommon;
+    constructor(yammerApiService: YammerApi, graphTokenService: GraphTokenService, appState: AppState);
+    migrateYammerNetworks(data: any): Promise<void>;
+    exportUserDataByModel(networkInfo: NetworkInfo, migrationResult: any, actionMsg: any): Promise<void>;
+    migrateNetworkUsers(migrationResult: any, networkInfo: any, actionMsg: any): Promise<void>;
+    migrateNetworkUser(networkInfo: NetworkInfo, user: any, migrationResult: any): Promise<void>;
+    migrateNetworkGroups(networkInfo: NetworkInfo, GroupSetting: YammerGroupSetting[], migrationResult: YammerJobSettings, actionMsg?: any): Promise<void>;
+    deleteOldData(dir?: any): Promise<void>;
+    getFileSize(file: any): number;
+    ExportedDetailsJSON(path: any, dateTime: any, type?: string): Promise<void>;
+    ReadExportedDetailsJSON(path: any): Promise<any>;
+}
